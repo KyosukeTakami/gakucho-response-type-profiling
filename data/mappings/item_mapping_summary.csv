@@ -1,0 +1,16 @@
+year,subject,booklet,n_mapped
+H27,LANG,A,33
+H27,LANG,B,9
+H27,MATH,A,36
+H27,MATH,B,15
+H27,SCI,merged,25
+H30,LANG,A,32
+H30,LANG,B,9
+H30,MATH,A,36
+H30,MATH,B,14
+H30,SCI,merged,27
+R4,LANG,merged,14
+R4,MATH,merged,14
+R4,SCI,merged,21
+R7,LANG,merged,14
+R7,MATH,merged,15

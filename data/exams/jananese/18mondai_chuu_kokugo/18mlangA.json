@@ -1,0 +1,555 @@
+[
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "1(一)",
+  "correct_condition": "次の条件を満たして解答している。\n① 【意見１】と【意見２】の両方の内容を取り入れて書いている。\n② 「なお，市立図書館では，」に適切に続けて，伝えたいことが分かるように書いている。\n③ 三十字以内の一文で書いている。",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "(なお, 市立図書館では,) パソコンを利用するには, 受付で申し込むとよい (。) (22字) (解答類型４)",
+    "(なお, 市立図書館では, ) パソコンが設置されていますが, 数に限りがあります(。) (24字) (解答類型４)"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 87.7 , "correct": true, "answer_type": "【村井さんの感想】: ４, 【清水さんの感想】: ５"},
+    {"type_id":  2, "response_rate_percent": 5.3, "correct": false, "answer_type": "【村井さんの感想】:４, 【清水さんの感想】: ５以外"},
+    {"type_id":  3, "response_rate_percent": 2.7, "correct": true, "answer_type": "【村井さんの感想】:４以外, 【清水さんの感想】: ５"},
+    {"type_id": 99, "response_rate_percent": 4.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "2(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 3.8, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 89.7, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 3.2, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 2.9, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "2(二)",
+  "correct_condition": "次の条件を満たして解答している。\n① 【意見１】と【意見２】の両方の内容を取り入れて書いている。\n② 「なお，市立図書館では，」に適切に続けて，伝えたいことが分かるように書いている。\n③ 三十字以内の一文で書いている。",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "（なお，市立図書館では，）パソコンを利用するには，受付で申し込むとよい（。）（22字）（解答類型４）",
+    "（なお，市立図書館では，）パソコンが設置されていますが，数に限りがあります（。）（24字）（解答類型４）",
+    "（なお，市立図書館では，）受付で申し込めますが，数に限りがあるのでお気を付けください（。）（29字）（解答類型４）",
+    "（なお，市立図書館では，）数に限りがあるので利用を希望する人は受付で申し込んでください（。）（30字）（解答類型４）",
+    "（なお，市立図書館では，）パソコンが利用できますが，数に限りがあります（。）（22字）（解答類型４）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 64.4, "correct": true, "answer_type": "条件①，②，③を満たして解答しているもの"},
+    {"type_id":  2, "response_rate_percent": 3.7, "correct": false, "answer_type": "条件①，②を満たし，条件③を満たさないで解答しているもの"},
+    {"type_id":  3, "response_rate_percent": 1.1, "correct": false, "answer_type": "条件①，③を満たし，条件②を満たさないで解答しているもの"},
+    {"type_id":  4, "response_rate_percent":23.1 , "correct": false, "answer_type": "条件②，③を満たし，条件①を満たさないで解答しているもの"},
+    {"type_id": 99, "response_rate_percent": 4.5, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 3.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "3(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 88.4, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 6.8, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 3.7, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 0.9, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "3(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 6.6, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 3.5, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 83.2, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 6.4, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "4(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 27.3, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 5.9, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 3.1, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 63.5, "correct": true, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "4(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 6.3, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 79.8, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 8.4, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 5.2, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "5(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 8.5, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 8.9, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 5.3, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 76.7, "correct": true, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "5(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 8.2, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 26.4, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 60.0, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 5.1, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "6(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 72.8, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 3.7, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 3.9, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 19.1, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "6(二)",
+  "correct_condition": "次の条件を満たして解答している。\n① 黒川さんと木村さんのそれぞれの理由を確認しなければならないことが分かるように書いている。\n② 「黒川さんと木村さんは，」に続けて，実際に話すように適切に書いている。",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "（黒川さんと木村さんは，）どう思いますか（。）（解答類型３）",
+    "（黒川さんと木村さんは，）確認しなければならないことがあります（。）（解答類型３）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 66.3, "correct": true, "answer_type": "条件①，②を満たして解答しているもの"},
+    {"type_id":  2, "response_rate_percent": 0.1, "correct": false, "answer_type": "条件①を満たし，条件②を満たさないで解答しているもの"},
+    {"type_id":  3, "response_rate_percent": 17.7, "correct": false, "answer_type": "条件②を満たし，条件①を満たさないで解答しているもの"},
+    {"type_id": 99, "response_rate_percent": 2.9, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 13.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "7(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 6.3, "correct": false, "answer_type": "①"},
+    {"type_id":  2, "response_rate_percent": 4.2, "correct": false, "answer_type": "②"},
+    {"type_id":  3, "response_rate_percent": 87.5, "correct": true, "answer_type": "③"},
+    {"type_id":  4, "response_rate_percent": 1.3, "correct": false, "answer_type": "④"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "7(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 3.4, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 88.7, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 2.2, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 4.8, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(一)1",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": ["帯","重"],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 79.5, "correct": true, "answer_type": "束（ねる）"},
+    {"type_id": 99, "response_rate_percent": 7.6, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 12.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(一)2",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": ["膜", "舞"],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 73.4, "correct": true, "answer_type": "幕"},
+    {"type_id": 99, "response_rate_percent": 12.5, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 14.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(一)３",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": ["詐", "優"],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 71.9, "correct": true, "answer_type": "許（す）"},
+    {"type_id": 99, "response_rate_percent": 9.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 19.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(二)1",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "もがた（解答類型２）",
+    "もはん（解答類型２）",
+    "もっけい（解答類型３）",
+    "ぼけい（解答類型３）",
+    "まくがた（解答類型99）",
+    "きがた（解答類型99）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 95.9, "correct": true, "answer_type": "もけい"},
+    {"type_id":  2, "response_rate_percent":  1.2, "correct": true, "answer_type": "「もけい」のうち「も」だけ正しく解答"},
+    {"type_id":  3, "response_rate_percent":  0.3, "correct": true, "answer_type": "「もけい」のうち「けい」だけ正しく解答"},
+    {"type_id": 99, "response_rate_percent":  0.8, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(二)2",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "は（る）（解答類型99）",
+    "とどこお（る）（解答類型99）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 97.9, "correct": true, "answer_type": "こお（る）"},
+    {"type_id": 99, "response_rate_percent":  1.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(二)3",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "ま（く）（解答類型99）",
+    "まね（く）（解答類型99）"
+    ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 98.2, "correct": true, "answer_type": "みが（く）"},
+    {"type_id": 99, "response_rate_percent": 0.8, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 1.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(三)ア",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 6.1, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 78.1, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  4.2, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 10.7, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(三)イ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 91.2, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 1.5, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 6.2, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 0.6, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(三)ウ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  7.5, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  2.6, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  0.9, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 88.3, "correct":  true, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(三)エ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 22.2, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 29.5, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 10.0, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 37.3, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(三)オ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 24.0, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  9.4, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 62.4, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  3.3, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(三)カ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 65.8, "correct": true,  "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  7.7, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 24.5, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  1.0, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(三)キ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  2.2, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  0.8, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  0.8, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 95.3, "correct": true,  "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(四)1",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  1.0, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 94.8, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  2.5, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  0.9, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(四)2",
+  "correct_condition": "次の条件を満たして解答している。\n① 「心を打たれた」の正しい意味を理解して書いている。\n＊ 条件①は，設問四１で正答しているかどうかで判断する。\n② 「心を打たれた」の主語を明確にして書いている。\n③ 「誰（何）」のことに「心を打たれた」のかが分かるように書いている。\n④ 「どのようなこと」に「心を打たれた」のかが分かるように書いている。\n⑤ 一文で書いている。",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "親友の勇気ある行動に（心を打たれた。）（解答類型５）",
+    "映画の最後のシーンに（心を打たれた。）（解答類型５）",
+    "ピアノを上手に演奏している彼に（心を打たれた。）（解答類型５）",
+    "サッカーの試合で，最後まで諦めずにプレーする選手たちに（心を打たれた。）（解答類型５）"],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 22.8, "correct": true, "answer_type": "条件①，②，③，④，⑤を満たして解答しているもの"},
+    {"type_id":  2, "response_rate_percent":  0.1, "correct": false, "answer_type": "条件①，②，③，④を満たし，条件⑤を満たさないで解答しているもの"},
+    {"type_id":  3, "response_rate_percent":  0.8, "correct": false, "answer_type": "条件①，②，③，⑤を満たし，条件④を満たさないで解答しているもの"},
+    {"type_id":  4, "response_rate_percent":  1.1, "correct": false, "answer_type": "条件①，②，④，⑤を満たし，条件③を満たさないで解答しているもの"},
+    {"type_id":  5, "response_rate_percent": 63.3, "correct": false, "answer_type": "条件①，③，④，⑤を満たし，条件②を満たさないで解答しているもの"},
+    {"type_id":  6, "response_rate_percent":  0.6, "correct": false, "answer_type": "条件②，③，④，⑤を満たし，条件①を満たさないで解答しているもの"},
+    {"type_id": 99, "response_rate_percent":  5.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 6.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(五)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 54.6, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 18.3, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 15.3, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 10.5, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(六)1",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 91.3, "correct": true, "answer_type": "「言うには」と解答しているもの\n「言う」，「言うに」と解答しているものも正答とする。"},
+    {"type_id":  2, "response_rate_percent": 0.3, "correct": false, "answer_type": "「いはく」を現代仮名遣いに直して解答しているもの"},
+    {"type_id": 99, "response_rate_percent": 3.5, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 5.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(六)2",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 63.4, "correct": true, "answer_type": "とおさざるなし"},
+    {"type_id":  2, "response_rate_percent": 13.1, "correct": false, "answer_type": "「とほさざるなし」の意味"},
+    {"type_id": 99, "response_rate_percent": 16.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 7.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2018",
+  "question_number": "8(六)3",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 4.6, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 7.7, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 4.0, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 81.6, "correct": true, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  2.1, "correct": false, "answer_type": "無回答"}
+  ]
+}
+]

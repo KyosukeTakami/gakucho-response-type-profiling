@@ -1,0 +1,81 @@
+# Dataset registry (spec §5, §16). Drives io / item_mapping / linkage_validation.
+#
+# NOTE ON PATHS: the real restricted CSVs currently live under data/students/
+# and data/schools/ (git-ignored). The `student_csv` paths point there.
+#
+# Column counts and booklet structure differ by year — never hard-code
+# positions. `booklet_structure: split` => separate A/B; `merged` => single.
+
+# Canonical subject codes used in item_id.
+subjects:
+  LANG:                       # 国語
+    csv_type_tokens: ["国"]   # 類型_国A / 類型_国B / 類型_国
+    exam_dir: jananese        # NOTE: upstream directory typo for "japanese"
+  MATH:                       # 数学
+    csv_type_tokens: ["数"]
+    exam_dir: math
+  SCI:                        # 理科 — single booklet in every year (no A/B)
+    csv_type_tokens: ["理"]
+    exam_dir: science
+
+school_level: JHS   # 中学校 (junior high school)
+
+# type_id cell prefix in the CSV header, and quote-stripping note:
+# later-year (R7) headers are wrapped in double quotes — strip before matching.
+type_column_prefix: "類型_"
+correct_column_prefix: "正誤_"
+
+datasets:
+  H27:
+    western_year: 2015
+    era: 平成27
+    booklet_structure: split
+    student_csv: data/students/2015_H27_studetns.csv
+    school_csv: data/schools/2015_H27_middle-schools.csv
+    expected_columns: 615
+    answer_keys:
+      LANG: {A: data/exams/jananese/15mondai_chuu_kokugo/15mlangA.json,
+             B: data/exams/jananese/15mondai_chuu_kokugo/15mlangB.json}
+      MATH: {A: data/exams/math/15mondai_chuu_suugaku/15mmathA.json,
+             B: data/exams/math/15mondai_chuu_suugaku/15mmathB.json}
+      SCI:  {merged: data/exams/science/15mondai_chuu_rika/15msci.json}
+
+  H30:
+    western_year: 2018
+    era: 平成30
+    booklet_structure: split
+    student_csv: data/students/2018_H30_studetns.csv
+    school_csv: data/schools/2018_H30_middle_schools.csv
+    expected_columns: 577
+    answer_keys:
+      LANG: {A: data/exams/jananese/18mondai_chuu_kokugo/18mlangA.json,
+             B: data/exams/jananese/18mondai_chuu_kokugo/18mlangB.json}
+      MATH: {A: data/exams/math/18mondai_chuu_suugaku/18mmathA.json,
+             B: data/exams/math/18mondai_chuu_suugaku/18mmathB.json}
+      SCI:  {merged: data/exams/science/18mondai_chuu_rika/18msci.json}
+
+  R4:
+    western_year: 2022
+    era: 令和4
+    booklet_structure: merged   # 2019 reform ended the A/B split
+    student_csv: data/students/2022_R4_studetns.csv
+    school_csv: data/schools/2022_R4_middle_schools.csv
+    expected_columns: 427
+    answer_keys:
+      LANG: {merged: data/exams/jananese/22mondai_chuu_kokugo/22mlang.json}
+      MATH: {merged: data/exams/math/22mondai_chuu_suugaku/22mmath.json}
+      SCI:  {merged: data/exams/science/22mondai_chuu_rika/22msci.json}
+
+  R7:
+    western_year: 2025
+    era: 令和7
+    booklet_structure: merged
+    student_csv: data/students/2025_R7_students.csv
+    school_csv: data/schools/2025_R7_middle_schools.csv
+    expected_columns: 380
+    answer_keys:
+      # WARNING: 25mlang.json is malformed JSON (unescaped '"' in embedded HTML).
+      # The loader falls back to a lenient parse; see io.load_answer_key.
+      LANG: {merged: data/exams/jananese/25mondai_chuu_kokugo_0317fixed/25mlang.json}
+      MATH: {merged: data/exams/math/25mondai_chuu_suugaku_0325fixed/25mmath.json}
+      # SCI: no 2025 science answer key present in data/exams/science/.

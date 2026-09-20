@@ -1,0 +1,8 @@
+# Analysis settings (spec §6). Populated as later phases are implemented.
+seed: 20250723
+linkage:
+  # Max acceptable per-type absolute difference (percentage points) between
+  # micro-data aggregate share and JSON response_rate_percent.
+  response_rate_tolerance: 2.0
+latent_class:
+  k_range: [2, 10]

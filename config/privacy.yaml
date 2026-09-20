@@ -1,0 +1,8 @@
+# Disclosure-control settings (spec §9).
+# If the institution or data provider imposes stricter rules, those take precedence.
+minimum_cell_size: 10
+suppress_school_level_outputs: true
+suppress_student_examples: true
+round_percentages_to: 1
+max_cross_tab_dimensions: 2
+allow_row_level_export: false

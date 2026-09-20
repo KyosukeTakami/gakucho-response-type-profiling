@@ -1,0 +1,178 @@
+[
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2015",
+  "question_number": "1(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 73.6, "correct": true, "answer_type": "２, ３"},
+    {"type_id":  9, "response_rate_percent": 26.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2015",
+  "question_number": "1(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 87.5, "correct": true, "answer_type": "ア, ウ"},
+    {"type_id":  9, "response_rate_percent": 12.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2015",
+  "question_number": "1(三)",
+  "correct_condition": "次の条件を満たして解答している。① AとBのいずれか一つの 〈演奏するタイミング〉を選んで, その記号を塗り潰している。\n② 【ノート】の内容と結び付けて, 〈演奏するタイミング〉を選んだを具体的に書いている。\n③ 五十字以上, 八十字以内で書いている。",
+  "correct_examples": [
+    "A: 温かみのある音色といっても言葉だけでは分かりづらいと思うので,実際に演奏して聞かせれば, 聞き手が音の温かみを実感し, 一層興味をもってもらえると思うからです。 (79字)",
+    "A: フリップ２のときにオカリナを吹くところを見れば, 吹き口への息の吹き込み方や, 指穴を押さえる様子がよく分かり, 興味をもってもらえると思う。 (69字)",
+    "B: 私なら３のときに吹きます。なぜなら, ここで吹けば, オカリナがリコーダーと同じような指使いであることを見せられ, 演奏の仕方を理解してもらえるからです。 (75字)",
+    "B: 実際に簡単な曲を吹いてみせれば, この曲ならすぐに吹けそうだと思い, 聞き手がやってみたい気持ちになるから。 (53字)"
+  ],
+  "incorrect_examples": [
+    "B: フリップ２と３でオカリナについて説明しているため, その説明を聞いてから演奏した方がより伝わると思うから。 それに最後に演奏した方が印象に残ると思うから。 (76字)（解答類型3）",
+    "A: なぜなら, ２はオカリナの温かみのある音色や陶器などの材質を説明していて, ３は発表のまとめの働きをしている。よって, ２のタイミングの方がよいから。 (73字)（解答類型3）",
+    "B: フリップ３で,リコーダーと同じような指使いであることや, カンタンな曲ならすぐ吹けるようになることを説明しているからです。 (59字)（解答類型3）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 56.6, "correct": true, "answer_type": "条件①，②，③を満たして解答しているもの"},
+    {"type_id":  2, "response_rate_percent":  0.2, "correct": false, "answer_type": "条件①，②を満たし，③を満たさないで解答しているもの"},
+    {"type_id":  3, "response_rate_percent": 34.4, "correct": false, "answer_type": "条件①，③を満たし，②を満たさないで解答しているもの"},
+    {"type_id":  9, "response_rate_percent":  6.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  2.7, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2015",
+  "question_number": "2(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  5.9, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 83.0, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  6.0, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  4.8, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2015",
+  "question_number": "2(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 11.1, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  9.0, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 68.4, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 11.1, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2015", 
+  "question_number": "2(三)",
+  "correct_condition": "① 【Ａ ページの文章】,【Ｂ 日本の人口推移を表したグラフ】，\n【Ｃ 雑誌の記事の一部】の中からいずれか二つを選んで，その記号を塗り潰している。\n② 選んだ二つの資料の内容を適切に取り上げて書いている。\n③ 2020年の日本がどのような社会になっているかを予想して具体的に書いている。\n④ 社会にどのように関わっていきたいかを具体的に書いている。\n⑤ 「二〇二〇年の日本は，」に続けて，八十字以上，百二十字以内で書いている。",
+  "correct_examples": [
+    "ＡとＢ: （二〇二〇年の日本は，）オリンピック・パラリンピックの影響で様々なスポーツに注目が集まるだろう。 今後増えていく高齢者もスポーツに関心をもつと思われる。そのような社会に, 私は, スポーツ関連のボランティアをすることで積極的に関わっていきたい。 (118字)",
+    "ＡとＢ: （二〇二〇年の日本は，）Ｂのグラフからも分かるように，高齢化が進んで若者が減っていると予想されるので，若者の代表として努力し，オリンピックでメダルを取って日本を盛り上げたいと思います。 (91字)",
+    "ＡとＣ: （二〇二〇年の日本は，）オリンピックの開催で多くの外国人が訪れる社会になっていると思う。 空港などで様々なロボットが活用されることも予想できる。私は，ロボットを使ったり外国語で案内したりして，訪れた人たちを助けられるように勉強を頑張りたい。 (118字)",
+    "ＡとＣ: （二〇二〇年の日本は，）おそらくオリンピックの開催に向けて技術開発が進み，様々なロボットが開発されています。私は，そのような社会に関わっていくために，大学で科学技術に関する研究をしたいと考えています。 (99字)",
+    "ＢとＣ: （二〇二〇年の日本は，）高齢者が増え，その高齢者を支援する様々な生活支援ロボットが活躍する社会になっているのではないでしょうか。私は，今よりも更に安全で性能が高いロボットを開発する仕事に就き，社会に貢献したいと思いました。 (110字)",
+    "ＢとＣ: （二〇二〇年の日本は，）六十四歳以下の人口が今よりも減り，介護する人の不足が社会で問題になっているだろう。私は，装着型ロボットを使用して高齢者の介護をしていきたい。 (81字)"
+  ],
+  "incorrect_examples": [
+    "ＡとＢ: （二〇二〇年の日本は，）東京オリンピックが開催され，世界から多くの人がやって来て，世界とのつながりが広がる素晴らしい社会になっていると思う。だけど，少子高齢化で大変な社会だとも思う。 (90字)（解答類型３）",
+    "ＢとＣ: （二〇二〇年の日本は，）高齢化が進んでいくと考えられる。そうなれば，介護を必要とする人が増え，身体の動きを支援する装着型ロボットが幅広く活用されることになるだろう。自分もこれからの社会に関わっていきたい。 (101字)（解答類型３）",
+    "ＡとＣ: （二〇二〇年の日本は，）明るくてとてもよい国になっていると思います。今，皆がやっていることが，日本を支えていると思うし，夢が夢のままで終わらないように頑張って活動している人がたくさんいるからです。私も頑張って関わっていきたいと思います。 (117字)（解答類型９）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 23.3, "correct": true, "answer_type": "条件①，②，③，④，⑤を満たして解答しているもの"},
+    {"type_id":  2, "response_rate_percent":  0.2, "correct": false, "answer_type": "条件①，②，③，④を満たし，⑤を満たさないで解答しているもの"},
+    {"type_id":  3, "response_rate_percent": 44.6, "correct": false, "answer_type": "条件①，②，③，⑤を満たし，④を満たさないで解答しているもの"},
+    {"type_id":  4, "response_rate_percent":  0.1, "correct": false, "answer_type": "条件①，②，④，⑤を満たし，③を満たさないで解答しているもの"},
+    {"type_id":  5, "response_rate_percent":  2.3, "correct": false, "answer_type": "条件①，③，④，⑤を満たし，②を満たさないで解答しているもの"},
+    {"type_id":  9, "response_rate_percent": 25.8, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  3.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2015",
+  "question_number": "3(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  3.4, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  4.6, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  2.5, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 88.8, "correct": true, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2015",
+  "question_number": "3(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  3.8, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 83.0, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  8.1, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  4.4, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.7, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2015",
+  "question_number": "3(三)",
+  "correct_condition": "次の条件を満たして解答している。① 最後の一文があった方がよいか, ない方がよいかを明確にして，自分の考えを書いている。\n② 話の展開を適切に取り上げて，理由を書いている。\n③ 五十字以上，八十字以内で書いている。",
+  "correct_examples": [
+    "最後の一文はあった方がよいと思います。なぜなら，最後が真っ暗闇で終われば，暗闇の恐ろしさが繰り返される展開になるため，読み手の恐怖感が一層増すと思うからです。 (80字)",
+    "蕎麦屋がのっぺらぼうになった直後に明かりが消えて暗闇になれば，この後，男がどうなるのだろうと読み手の想像が膨らむから，あったほうがよい。 (68字)",
+    "ない方がよいと思います。のっぺらぼうが現れる場面で終わったほうが，恐怖から逃れたと思ったのに再び恐怖に襲われるという展開の面白さが強調されるからです。 (75字)",
+    "先の蕎麦屋ものっべらぼうだったという衝撃的な終わり方の方が男の恐怖感が伝わるので，ない方がよい。 (54字)"
+  ],
+  "incorrect_examples": [
+    "最後の一文はあった方がよいと思います。なぜなら，その文があることによって読む人の想像が広がるとともに怖さを感じることができ，とても印象深くなるからです。 (77字)（解答類型３）",
+    "最後の一文はない方がよい。なぜなら,「のっべらぼうとなった」というところで終わったほうが，話が面白いから。 (53字)（解答類型３）",
+    "女の顔には眼も鼻も口もなく，男は悲鳴を上げて逃げ出して，遠くに辛うじて蛍の火ぐらいの大きさに見えたものを屋台の火だと思ったので，あったほうがよい。 (73字)（解答類型９）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 31.7, "correct": true, "answer_type": "条件①，②，③を満たして解答しているもの"},
+    {"type_id":  2, "response_rate_percent":  0.1, "correct": false, "answer_type": "条件①，②を満たし，③を満たさないで解答しているもの"},
+    {"type_id":  3, "response_rate_percent": 53.8, "correct": false, "answer_type": "条件①，③を満たし，②を満たさないで解答しているもの"},
+    {"type_id":  4, "response_rate_percent":  0.2, "correct": false, "answer_type": "条件②，③を満たし，①を満たさないで解答しているもの"},
+    {"type_id":  9, "response_rate_percent":  3.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 10.9, "correct": false, "answer_type": "無回答"}
+  ]
+}
+]

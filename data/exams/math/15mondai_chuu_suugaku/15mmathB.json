@@ -1,0 +1,326 @@
+[
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "1(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "（$y=$）$ax$（解答類型７）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 30.6, "correct": true, "answer_type": "$0.6x$（数学的の同値と判断できるものを含む。以下同様。）"},
+    {"type_id":  2, "response_rate_percent":  2.1, "correct": false, "answer_type": "$0.3x$"},
+    {"type_id":  3, "response_rate_percent":  3.0, "correct": false, "answer_type": "$0.5x$"},
+    {"type_id":  4, "response_rate_percent":  1.2, "correct": false, "answer_type": "$0.4x$"},
+    {"type_id":  5, "response_rate_percent":  3.2, "correct": false, "answer_type": "$0.8x$または$0.48x$"},
+    {"type_id":  6, "response_rate_percent":  2.7, "correct": false, "answer_type": "$\\frac{5}{3}x$"},
+    {"type_id":  7, "response_rate_percent": 18.9, "correct": false, "answer_type": "上記１～６以外で比例の式を解答しているもの。"},
+    {"type_id":  8, "response_rate_percent":  9.4, "correct": false, "answer_type": "上記１～７以外で一次関数の式を解答しているもの。"},
+    {"type_id":  9, "response_rate_percent":  8.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 20.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "1(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 10.0, "correct": false, "answer_type": "ア（5m）"},
+    {"type_id":  2, "response_rate_percent": 21.5, "correct": false, "answer_type": "イ（6m）"},
+    {"type_id":  3, "response_rate_percent": 35.5, "correct": true, "answer_type": "ウ（7m）"},
+    {"type_id":  4, "response_rate_percent": 32.1, "correct": false, "answer_type": "エ（8m）"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "1(3)",
+  "correct_condition": "イを選択し，次の(a)，(b)のいずれかについて記述しているもの。\n(a) 映像の明るさが投映画面の面積に反比例すること。\n(b) 文字や数値を用いて, 投映画面の面積を1/2倍にすると映像の明るさはいつも2倍になること。",
+  "correct_examples": [
+    "映像の明るさは投影画面の面積に反比例するから，投映画面の面積を1/2倍にすると映像の明るさは2倍になる。 （解答類型１）",
+    "投影画面の面積を変える前の光源の明るさを$a$，投影画面の面積を$b$とすると，\n  映像の明るさは, $a \\div b = \\frac{a}{b}$\n投映画面の面積を1/2倍にすると，\n  映像の明るさは, $a \\div \\frac{b}{2} = a \\times \\frac{2}{b} = \\frac{2a}{b}$\nよって，投影面積を1/2倍にすると，映像の明るさは2倍になる。（解答類型３）"
+  ],
+  "incorrect_examples": [
+    "イを選択: 投映画面の面積を小さくすると, 光がより集まるから, 映像が明るくなる。（解答類型６）",
+    "アを選択: 投映画面の面積と映像の明るさは比例しているので，投映画面の面積を2倍にすると，映像の明るさも2倍になり，明るくなる。（解答類型８）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  1.8, "correct": true, "answer_type": "イを選択: (a) について記述しているもの。\n(結論がなくてもよい。以下同様。)"},
+    {"type_id":  2, "response_rate_percent":  0.4, "correct": true, "answer_type": "イを選択: (a) についての記述が十分でないもの。"},
+    {"type_id":  3, "response_rate_percent":  3.4, "correct": true, "answer_type": "イを選択: (b) について記述しているもの。"},
+    {"type_id":  4, "response_rate_percent":  6.8, "correct": true, "answer_type": "イを選択: (b) について, 一般的に成り立つことについて記述していないが, 投映画面の面積を1/2倍にすると映像の明るさは2倍になることを記述しているもの。"},
+    {"type_id":  5, "response_rate_percent":  7.8, "correct": false, "answer_type": "イを選択: 式の読み取りに関する記述や計算などに誤りがあるもの。"},
+    {"type_id":  6, "response_rate_percent": 47.4, "correct": false, "answer_type": "イを選択: 上記以外の解答"},
+    {"type_id":  7, "response_rate_percent": 10.8, "correct": false, "answer_type": "イを選択: 無回答"},
+    {"type_id":  8, "response_rate_percent": 15.9, "correct": false, "answer_type": "アを選択"},
+    {"type_id":  9, "response_rate_percent":  0.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  5.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "2(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "60÷3=20（解答類型９）", "60/20=3（解答類型９）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 79.2, "correct": true, "answer_type": "3×20または20×3"},
+    {"type_id":  2, "response_rate_percent":  0.1, "correct": true, "answer_type": "20+20+20"},
+    {"type_id":  3, "response_rate_percent":  0.7, "correct": false, "answer_type": "3×□または□×3の□に20以外の整数を入れて解答しているもの。"},
+    {"type_id":  4, "response_rate_percent":  0.5, "correct": false, "answer_type": "言葉や文字を用いて解答しているもの。"},
+    {"type_id":  5, "response_rate_percent":  3.6, "correct": false, "answer_type": "上記１以外で，積が60になる乗法の式を解答しているもの。"},
+    {"type_id":  9, "response_rate_percent": 10.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  5.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "2(2)",
+  "correct_condition": "<$3(n+1)$と計算している場合>\n次の(a), (b)を記述している。\n(a) $n+1$は中央の整数だから,\n(b) $3(n+1)$は中央の整数の3倍である。\n\n<$3n+3$と計算している場合>\n次の(c), (d), (e) を記述している。\n(c) $3n+3$が$n+1$の3倍になることを示している。\n(d) $n+1$は中央の整数だから\n(e) $3n+3$は中央の整数の3倍である。",
+  "correct_examples": [
+    "$3(n+1)$\n$n+1$は中央の整数だから, $3(n+1)$は中央の整数の3倍である。\nしたがって, 連続する3つの整数の和は, 中央の整数の3倍である。\n（解答類型１）",
+    "$3n+3$\n$(3n+3)\\div=n+1$\nここで$n+1$は中央の整数だから,$3n+3$は中央の整数の3倍である。\nしたがって, 連続する3つの整数の和は, 中央の整数の3倍である。\n（解答類型５）"
+  ],
+  "incorrect_examples": [
+    "$n+(n+1)+(n+2)=3n$（解答類型９）",
+    "$n+(n+1)+(n+2)=3n+1$（解答類型９）",
+    "$n+(n+1)+(n+2)=3(n+3)$（解答類型９）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  4.7, "correct": true, "answer_type": "$3(n+1)$の場合: (a), (b) の両方を記述しているもの。"},
+    {"type_id":  2, "response_rate_percent":  7.8, "correct": true, "answer_type": "$3(n+1)$の場合: (a), (b) のどちらか一方を記述しているもの。"},
+    {"type_id":  3, "response_rate_percent": 28.3, "correct": true, "answer_type": "$3(n+1)$の場合: (a), (b) の両方を記述していないが, 中央の整数の3倍であることを示していると判断できるもの。"},
+    {"type_id":  4, "response_rate_percent":  0.2, "correct": false, "answer_type": "$3(n+1)$の場合: (a), (b) の記述に誤りがあるもの。"},
+    {"type_id":  5, "response_rate_percent":  0.0, "correct": true, "answer_type": "$3n+3$の場合: (c), (d), (e) の全てを記述しているもの。"},
+    {"type_id":  6, "response_rate_percent":  3.3, "correct": true, "answer_type": "$3n+3$の場合: (c) と (d) , (c) と (e) , または(c)のみを記述しているもの。"},
+    {"type_id":  7, "response_rate_percent":  7.1, "correct": false, "answer_type": "$3n+3$の場合: 次のいずれかの場合に当てはまるもの。\n・(d)と(e)を記述しているもの。\n・(d)のみを記述しているもの。\n・(e)のみを記述しているもの。\n・(c), (d), (e)を記述していないもの。"},
+    {"type_id":  8, "response_rate_percent":  0.9, "correct": false, "answer_type": "$3n+3$の場合: (c), (d), (e)の記述に誤りがあるもの。"},
+    {"type_id":  9, "response_rate_percent": 24.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 23.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "2(3)",
+  "correct_condition": "「〇〇は，◇◇になる。」という形で，次の(a)，(b)または(a)，(c)の条件を満たし，成り立つ事柄を記述している。\n  (a)○○が，「連続する5つの整数の和」である。\n  (b)◇◇が，「中央の整数の5倍」である。\n  (c)◇◇が，「5の倍数」または「中央の整数の倍数」である。",
+  "correct_examples": [
+    "連続する5つの整数の和は，中央の整数の5倍になる（解答類型１）"
+  ],
+  "incorrect_examples": [
+    "連続する 5つの整数は, 中央の整数の5倍になる。","連続する 3 つの整数の和は, 中央の整数の 5倍になる。"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 59.5, "correct": true, "answer_type": "(a)，(b)の条件を満たして記述しているもの。"},
+    {"type_id":  2, "response_rate_percent": 1.6, "correct": true, "answer_type": "(a)の「連続する5つの整数の和」に関する記述が十分でなく，(b)の条件を満たして記述しているもの。"},
+    {"type_id":  3, "response_rate_percent": 0.3, "correct": false, "answer_type": "(a)「連続する5つの整数の和」に関する記述がなく，(b)の条件を満たして記述しているもの。"},
+    {"type_id":  4, "response_rate_percent": 2.5, "correct": true, "answer_type": "(a)，(c)の条件を満たして記述しているもの。"},
+    {"type_id":  5, "response_rate_percent": 0.4, "correct": true, "answer_type": "(a)の「連続する5つの整数の和」に関する記述が十分でなく，(c)の条件を満たして記述しているもの。"},
+    {"type_id":  6, "response_rate_percent": 0.1, "correct": false, "answer_type": "(a)の「連続する5つの整数の和」に関する記述がなく，(c)の条件を満たして記述しているもの。"},
+    {"type_id":  7, "response_rate_percent": 0.4, "correct": true, "answer_type": "(a)の条件を満たし，(b)，(c)以外に成り立つ事柄を記述しているもの。（(a)の「連続する5つの整数の和」に関する記述が十分でないものを含む。）"},
+    {"type_id":  8, "response_rate_percent": 3.2, "correct": false, "answer_type": "「○○は，◇◇になる。」という形で，(a)の条件を満たし，成り立たない事柄を記述しているもの。（(a)の「連続する5つの整数の和」に関する記述が十分でないものを含む。）"},
+    {"type_id":  9, "response_rate_percent": 13.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 18.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "3(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 43.4, "correct": true, "answer_type": "4"},
+    {"type_id":  2, "response_rate_percent":  4.5, "correct": false, "answer_type": "2"},
+    {"type_id":  3, "response_rate_percent": 21.0, "correct": false, "answer_type": "3"},
+    {"type_id":  4, "response_rate_percent":  9.8, "correct": false, "answer_type": "8"},
+    {"type_id":  5, "response_rate_percent": 3.0, "correct": false, "answer_type": "10"},
+    {"type_id":  9, "response_rate_percent": 9.8, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 8.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "3(2)",
+  "correct_condition": "次の(a), (b) について記述しているもの。\n(a) 2組の向かい合う辺がそれぞれ等しい四角形は平行四辺形であることを用いること。\n(b) EF=GH (またはEH=FG) となる位置に点Fをとること。",
+  "correct_examples": [
+    "2組の向かい合う辺がそれぞれ等しい四角形は平行四辺形であることを用いて, EF=GH となる位置に点Fをとる。（解答類型１）"
+  ],
+  "incorrect_examples": [
+    "1組の向かい合う辺が平行でその長さが等しい四角形は平行四辺形になるので,EF＝GHとなる位置に点Fをとる。（解答類型８）",
+    "平行四辺形になるための条件を用いる。（解答類型９）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 5.7, "correct": true, "answer_type": "(a)，(b)について記述しているもの。"},
+    {"type_id":  2, "response_rate_percent": 0.7, "correct": true, "answer_type": "(b)についての記述が十分でなく，(a)について記述しているもの。"},
+    {"type_id":  3, "response_rate_percent": 7.1, "correct": true, "answer_type": "(a)についての記述が十分でなく，(b)について記述しているもの。"},
+    {"type_id":  4, "response_rate_percent": 8.6, "correct": true, "answer_type": "(b)のみを記述しているもの。"},
+    {"type_id":  5, "response_rate_percent": 0.0, "correct": true, "answer_type": "上記１～４以外で正しく回答しているもの"},
+    {"type_id":  6, "response_rate_percent": 0.4, "correct": false, "answer_type": "(a)のみを記述しているもの。"},
+    {"type_id":  7, "response_rate_percent": 1.0, "correct": false, "answer_type": "(a)，(b)の両方について記述が十分でないもの。"},
+    {"type_id":  8, "response_rate_percent": 17.4, "correct": false, "answer_type": "(a)，(b)の記述に誤りがあるもの。"},
+    {"type_id":  9, "response_rate_percent": 11.7, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 47.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "4(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 43.4, "correct": true, "answer_type": "ア（∠AEB=∠CFD）"},
+    {"type_id":  2, "response_rate_percent": 13.2, "correct": false, "answer_type": "イ（AF=BE）"},
+    {"type_id":  3, "response_rate_percent": 22.5, "correct": false, "answer_type": "ウ（∠ABE=∠CDF）"},
+    {"type_id":  4, "response_rate_percent": 19.8, "correct": false, "answer_type": "エ（BE＝DF）"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "4(2)",
+  "correct_condition": "次の(a)，(b)とそれぞれの根拠を記述し，証明しているもの。\n(a) 「AB = CD」\n(b) 「∠ABE = ∠CDF」",
+  "correct_examples": [
+    "平行四辺形の対辺は等しいから,\n  AB = CD\n平行四辺形の対角は等しいから,\n  ∠ABE = ∠CDF（解答類型１）"
+  ],
+  "incorrect_examples": ["仮定より, AE = CF\nAD // BC, AE // CFより\n∠AEB ＝ ∠CFD（解答類型９）"],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 39.0, "correct": true, "answer_type": "(a)，(b)とそれぞれの根拠を記述しているもの。"},
+    {"type_id":  2, "response_rate_percent":  7.4, "correct": true, "answer_type": "上記 1 について，(a)と(b)の根拠の表現が十分でないもの。"},
+    {"type_id":  3, "response_rate_percent":  4.0, "correct": true, "answer_type": "(a)，(b)の根拠が抜けているもの。"},
+    {"type_id":  4, "response_rate_percent":  0.0, "correct": true, "answer_type": "上記１～３以外で, 正しく証明しているもの。"},
+    {"type_id":  5, "response_rate_percent":  0.0, "correct": true, "answer_type": "上記 4 について, 根拠が抜けていたり, 根拠の表現が十分でなかったりするが, 証明の筋道が正しいとわかるもの。\n（表現が十分でなかったり, 記号を書き忘れていたりするものを含む。）"},
+    {"type_id":  6, "response_rate_percent":  7.1, "correct": false, "answer_type": "上記１～３について, (a), (b) の根拠に誤りがあるもの。"},
+    {"type_id":  7, "response_rate_percent":  2.6, "correct": false, "answer_type": "(b)について 「∠ABE = ∠CDF = 90” 」と記述しているもの。"},
+    {"type_id":  8, "response_rate_percent":  3.7, "correct": false, "answer_type": "(a)，(b)の記述に誤りがあるもの。"},
+    {"type_id":  9, "response_rate_percent": 17.9, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 18.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "5(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 40.2, "correct": true, "answer_type": "201÷305または, 201÷305を用いた正しい式を解答しているもの"},
+    {"type_id":  2, "response_rate_percent":  0.0, "correct": true, "answer_type": "0.66や66%など，上記１を計算して割合を解答しているもの"},
+    {"type_id":  3, "response_rate_percent": 13.7, "correct": false, "answer_type": "305÷201または，305÷201を用いた式を解答しているもの"},
+    {"type_id":  4, "response_rate_percent":  0.0, "correct": false, "answer_type": "1.52や152%など，上記3を計算して割合を解答しているもの"},
+    {"type_id":  5, "response_rate_percent":  0.6, "correct": false, "answer_type": "上記２，４以外で，数値を解答しているもの"},
+    {"type_id":  9, "response_rate_percent": 19.4, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 26.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "5(2)",
+  "correct_condition": "次の(a)，(d)，または(b)，(d)，または(c)，(d)について記述しているもの。\n(a) 2回目の調査結果では，落とし物が極端に少ない学級があるから，平均値が下がっていること。\n(b) 1学級を除くとグラフの形がほとんど変わっていないこと，最頻値が変わらないこと，中央値が含まれる階級が変わらないことのいずれか。\n(c) 落とし物の個数が24個以上27個以下の学級が増えていること。\n(d) 1回目の調査結果より2回目の調査結果の方が，必ずしもよくなったとは言い切れないこと。",
+  "correct_examples": [
+    "2回目の調査結果では, 落とし物が1学級だけ極端に少ないから平均値が下がっているだけで, 他の学級の落とし物の状況がよくなっているとは限らないから，1回目より2回目の方がよくなっているとは言い切れない。（解答類型１）",
+    "2回目の調査結果では，落とし物の個数が0個以上3個以級が1学級あるけれど，それを除けばグラフの形は大きく変わっていないから，2回目の調査結果の方がよかったとは言い切れない。（解答類型２）",
+    "落とし物の個数が24個以上27個以下の学級は2回目の方が1学級多いから, 2回目の調査結果の方がよかったとは言い切れない。（解答類型３）"
+  ],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 0.1, "correct": true, "answer_type": "(a)，(d)について記述しているもの。"},
+    {"type_id":  2, "response_rate_percent": 0.0, "correct": true, "answer_type": "(b)，(d)について記述しているもの。"},
+    {"type_id":  3, "response_rate_percent": 3.8, "correct": true, "answer_type": "(c)，(d)について記述しているもの。"},
+    {"type_id":  4, "response_rate_percent": 0.3, "correct": true, "answer_type": "(a)について記述しているもの。"},
+    {"type_id":  5, "response_rate_percent": 0.1, "correct": true, "answer_type": "(b)について記述しているもの。"},
+    {"type_id":  6, "response_rate_percent": 19.6, "correct": true, "answer_type": "(c)について記述しているもの。"},
+    {"type_id":  7, "response_rate_percent": 35.6, "correct": false, "answer_type": "誤った数学的根拠を記述しているもの。または, 優香さんが作ったグラフを根拠としているが, グラフの読み取りに誤りがあるもの。"},
+    {"type_id":  9, "response_rate_percent": 11.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 29.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "5(3)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 10.2, "correct": false, "answer_type": "ア（$a+2b$の値が最も大きい学級にする。）"},
+    {"type_id":  2, "response_rate_percent": 67.8, "correct": true, "answer_type": "イ（$a+2b$の値が最も小さい学級にする。）"},
+    {"type_id":  3, "response_rate_percent": 12.2, "correct": false, "answer_type": "ウ（$2a+b$の値が最も大きい学級にする。）"},
+    {"type_id":  4, "response_rate_percent":  8.3, "correct": false, "answer_type": "エ（$2a+b$の値が最も小さい学級にする。）"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "6(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 46.9, "correct": true, "answer_type": "ア（比例する。）"},
+    {"type_id":  2, "response_rate_percent": 23.2, "correct": false, "answer_type": "イ（反比例する。）"},
+    {"type_id":  3, "response_rate_percent": 20.8, "correct": false, "answer_type": "ウ（比例でない一次関数である。）"},
+    {"type_id":  4, "response_rate_percent":  7.8, "correct": false, "answer_type": "エ（比例，反比例，一次関数のいずれでもない。）"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2015",
+  "question_number": "6(2)",
+  "correct_condition": "アを選択し, 次の(a)，(c)について記述しているもの，または，イを選択し，次の(b)，(c)について記述しているもの。\n(a) 表の数値の変化や対応をみること。または，比例定数を求めること。\n(b) 式に値を代入すること。\n(c) $y$の値が8のときの$x$の値を求めること。",
+  "correct_examples": [
+    "<アを選択した場合>\n例1 表から変化の割合を調べて,$y$が8のときの$x$の値を求める。\n（解答類型１）",
+    "<イを選択した場合>\n中心角の大きさと半径の長さの関係を表す式に$y=8$を代入して,$x$の値を求める。\n（解答類型５）"
+  ],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 6.0, "correct": true, "answer_type": "アを選択: (a)，(c)について記述しているもの。"},
+    {"type_id":  2, "response_rate_percent": 0.7, "correct": true, "answer_type": "アを選択: (c)について記述が十分でなく，(a)について記述しているもの。"},
+    {"type_id":  3, "response_rate_percent":  0.9, "correct": false, "answer_type": "アを選択: (c)について記述がなく，(a)について記述しているもの。"},
+    {"type_id":  4, "response_rate_percent": 27.5, "correct": false, "answer_type": "アを選択: 上記以外の解答，または無回答"},
+    {"type_id":  5, "response_rate_percent": 22.8, "correct": true, "answer_type": "イを選択: (b)，(c)について記述しているもの。"},
+    {"type_id":  6, "response_rate_percent":  2.5, "correct": true, "answer_type": "イを選択: (c)について記述が十分でなく，(b)について記述しているもの。"},
+    {"type_id":  7, "response_rate_percent":  0.7, "correct": false, "answer_type": "イを選択: (c)について記述がなく，(b)について記述しているもの。"},
+    {"type_id":  8, "response_rate_percent": 21.9, "correct": false, "answer_type": "イを選択: 上記以外の解答，または無回答"},
+    {"type_id":  9, "response_rate_percent":  0.4, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 16.7, "correct": false, "answer_type": "無回答"}
+  ]
+}
+]

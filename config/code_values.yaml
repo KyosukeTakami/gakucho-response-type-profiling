@@ -1,0 +1,39 @@
+# Special response-type codes (spec §4.3).
+#
+# These codes are NOT hard-coded in analysis logic. The JSON `answer_type`
+# string is the primary signal for classifying a type_id as omission / other;
+# this file documents the observed conventions and provides fallbacks.
+#
+# type_id is question-LOCAL. These special ids happen to be reserved across
+# questions, but their MEANING is still confirmed per item via answer_type.
+
+# Substrings in `answer_type` that mark an omission (無回答 / 無解答).
+omission_answer_type_markers:
+  - "無回答"
+  - "無解答"
+
+# Substrings in `answer_type` that mark an out-of-taxonomy ("other") response.
+other_answer_type_markers:
+  - "上記以外"
+
+# Fallback numeric ids, used only to cross-check the answer_type signal.
+# Detection order: answer_type markers first, then these.
+omission_type_ids:
+  - 0
+other_type_ids:
+  - 9
+  - 99
+
+# 正誤_* column coding (confirmed from H30/R4 crosstabs vs 類型_*):
+#   0 = 無回答 (omission), 1 = 正答 (correct), 2 = 誤答 (incorrect).
+# NOTE: this is a 3-value code, NOT binary correct/incorrect.
+correct_column_codes:
+  omission: 0
+  correct: 1
+  incorrect: 2
+
+# Sentinel values that may appear in the CSV 類型_* / 正誤_* cells for
+# "not applicable / not administered" (distinct from omission). Blank/NaN cells
+# are dropped from denominators. TBD — confirm against the variable dictionaries
+# whether NaN means "not administered" vs a data gap.
+csv_missing_sentinels: []

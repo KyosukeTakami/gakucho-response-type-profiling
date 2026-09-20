@@ -1,0 +1,125 @@
+[
+  {
+    "source": "SYNTHETIC",
+    "subject": "Synthetic Language",
+    "year": "2099",
+    "question_number": "1",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 0,
+        "response_rate_percent": 7.5,
+        "correct": false,
+        "answer_type": "無回答"
+      },
+      {
+        "type_id": 1,
+        "response_rate_percent": 59.5,
+        "correct": true,
+        "answer_type": "１"
+      },
+      {
+        "type_id": 2,
+        "response_rate_percent": 2.0,
+        "correct": false,
+        "answer_type": "２"
+      },
+      {
+        "type_id": 3,
+        "response_rate_percent": 30.5,
+        "correct": false,
+        "answer_type": "３"
+      },
+      {
+        "type_id": 99,
+        "response_rate_percent": 0.5,
+        "correct": false,
+        "answer_type": "上記以外の解答"
+      }
+    ]
+  },
+  {
+    "source": "SYNTHETIC",
+    "subject": "Synthetic Language",
+    "year": "2099",
+    "question_number": "2",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 0,
+        "response_rate_percent": 7.0,
+        "correct": false,
+        "answer_type": "無回答"
+      },
+      {
+        "type_id": 1,
+        "response_rate_percent": 77.5,
+        "correct": true,
+        "answer_type": "１"
+      },
+      {
+        "type_id": 2,
+        "response_rate_percent": 0.5,
+        "correct": false,
+        "answer_type": "２"
+      },
+      {
+        "type_id": 3,
+        "response_rate_percent": 1.5,
+        "correct": false,
+        "answer_type": "３"
+      },
+      {
+        "type_id": 99,
+        "response_rate_percent": 13.5,
+        "correct": false,
+        "answer_type": "上記以外の解答"
+      }
+    ]
+  },
+  {
+    "source": "SYNTHETIC",
+    "subject": "Synthetic Language",
+    "year": "2099",
+    "question_number": "3",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 0,
+        "response_rate_percent": 0.0,
+        "correct": false,
+        "answer_type": "無回答"
+      },
+      {
+        "type_id": 1,
+        "response_rate_percent": 39.0,
+        "correct": true,
+        "answer_type": "１"
+      },
+      {
+        "type_id": 2,
+        "response_rate_percent": 14.0,
+        "correct": false,
+        "answer_type": "２"
+      },
+      {
+        "type_id": 3,
+        "response_rate_percent": 26.0,
+        "correct": false,
+        "answer_type": "３"
+      },
+      {
+        "type_id": 99,
+        "response_rate_percent": 21.0,
+        "correct": false,
+        "answer_type": "上記以外の解答"
+      }
+    ]
+  }
+]

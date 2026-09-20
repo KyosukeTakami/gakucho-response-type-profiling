@@ -1,0 +1,3 @@
+archetype,k_units,pooled_smd,ci_lo,ci_hi,tau,I2_pct
+offtax,10,0.555,0.428,0.683,0.205,99.7
+omission,10,-0.817,-0.987,-0.646,0.275,99.6

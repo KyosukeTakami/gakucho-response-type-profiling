@@ -1,0 +1,478 @@
+[
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "1(1) 化学式",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 79.9, "correct": true, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 10.7, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent":  8.3, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent":  0.9, "correct": false, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "1(1) 濃度",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 46.0, "correct":  true, "answer_type": "塩化ナトリウムの質量: 50, 水の質量: 50"},
+    {"type_id":  2, "response_rate_percent":  4.7, "correct": false, "answer_type": "塩化ナトリウムの質量: 5, 水の質量:100"},
+    {"type_id":  3, "response_rate_percent":  2.5, "correct": false, "answer_type": "塩化ナトリウムの質量: 5, 水の質量:上記以外の解答，無解答"},
+    {"type_id":  4, "response_rate_percent":  2.4, "correct": false, "answer_type": "塩化ナトリウムの質量: 50, 水の質量: 50"},
+    {"type_id":  5, "response_rate_percent":  1.4, "correct": false, "answer_type": "塩化ナトリウムの質量: 50, 水の質量:上記以外の解答，無解答"},
+    {"type_id":  6, "response_rate_percent":  0.1, "correct": false, "answer_type": "塩化ナトリウムの質量: 0.5, 水の質量: 99.5"},
+    {"type_id":  7, "response_rate_percent":  1.0, "correct": false, "answer_type": "塩化ナトリウムの質量: 0.5, 水の質量:上記以外の解答，無解答"},
+    {"type_id":  8, "response_rate_percent":  2.4, "correct": false, "answer_type": "塩化ナトリウムの質量: 上記以外の解答，無解答, 水の質量:100"},
+    {"type_id":  9, "response_rate_percent": 22.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 17.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "1(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 33.4, "correct": true, "answer_type": "X:ア, Y:ア"},
+    {"type_id":  2, "response_rate_percent": 13.0, "correct": false, "answer_type": "X:ア,Y:イ"},
+    {"type_id":  3, "response_rate_percent": 19.0, "correct": false, "answer_type": "X:イ,Y:ア"},
+    {"type_id":  4, "response_rate_percent": 34.3, "correct": false, "answer_type": "X:イ,Y:イ"},
+    {"type_id":  9, "response_rate_percent": 0.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "1(3)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": ["空気より軽いから（解答類型9）","水に弱い性質だから（解答類型9）","水に強くないため消えてしまう（解答類型9）"],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 53.3, "correct": true, "answer_type": "水に〔少し〕溶けるから。"},
+    {"type_id":  2, "response_rate_percent": 0.4, "correct": true, "answer_type": "水と反応するから。"},
+    {"type_id":  3, "response_rate_percent": 2.9, "correct": false, "answer_type": "水に溶けない（溶けにくい）から。"},
+    {"type_id":  4, "response_rate_percent": 0.4, "correct": false, "answer_type": "最初に発生した気体を捨てるから。"},
+    {"type_id":  5, "response_rate_percent": 0.0, "correct": false, "answer_type": "酸性になるから。"},
+    {"type_id":  6, "response_rate_percent": 4.8, "correct": false, "answer_type": "空気より重いから。"},
+    {"type_id":  7, "response_rate_percent": 0.1, "correct": false, "answer_type": "下方置換〔法〕で集めるから。"},
+    {"type_id":  8, "response_rate_percent": 0.4, "correct": false, "answer_type": "白くにごるから。"},
+    {"type_id":  9, "response_rate_percent": 19.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 18.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "1(4)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 4.2, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 11.4, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 74.0, "correct": true, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 10.0, "correct": false, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "1(5)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 16.9, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 17.9, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 12.0, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 52.5, "correct": true, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "1(6)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 16.5, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 16.8, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 58.2, "correct": true, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent":  7.3, "correct": false, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "2(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 77.9, "correct": true, "answer_type": "5"},
+    {"type_id":  2, "response_rate_percent":  0.8, "correct": false, "answer_type": "4"},
+    {"type_id":  9, "response_rate_percent": 12.5, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  8.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "2(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 48.6, "correct": true, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 41.8, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 6.3, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 2.9, "correct": false, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "2(3)",
+  "correct_condition": "エを選択し, 次の(a), (b)を満たしているもの。\n(a) 水蒸気が水滴 (水の粒) に状態変化することについて記述している。\n(b) 水蒸気が冷やされることについて記述している。\n例 水蒸気が冷やされて水滴 (水の粒) になり, 雲ができる。",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "上昇した空気のかたまりが膨張し，温度が上がる（解答類型8）",
+    "水滴があたためられて，水蒸気になり雲ができる（解答類型4）",
+    "あまり多く含んでいない（解答類型5）", 
+    "少ない（解答類型5）",
+    "そのまま上昇する（解答類型6）",
+    "低気圧が発生しているところで上昇する（解答類型6）",
+    "前線に沿って上昇する（解答類型6）",
+    "暖気と寒気によって上昇する（解答類型6）",
+    "空気のかたまりは下降する，上昇しない（解答類型7）"],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 13.7, "correct": true, "answer_type": "エを選択の場合: (a), (b)を満たしているもの。"},
+    {"type_id":  2, "response_rate_percent":  0.3, "correct": true, "answer_type": "エを選択の場合: (a)を満たしているが,  (b) を満たしていないもの。"},
+    {"type_id":  3, "response_rate_percent":  1.0, "correct": true, "answer_type": "エを選択の場合: (b)を満たしているが,  (a) を満たしていないもの。"},
+    {"type_id":  4, "response_rate_percent": 27.6, "correct": false, "answer_type": "エを選択の場合: 上記以外の解答又は無回答"},
+    {"type_id":  5, "response_rate_percent":  0.4, "correct": false, "answer_type": "アを選択の場合: 水蒸気量について, 「比較的多くふくんだ」という記述を書き直しているもの。"},
+    {"type_id":  6, "response_rate_percent":  1.3, "correct": false, "answer_type": "アを選択の場合: 「S島の斜面に沿って」という記述を書き直しているもの。」"},
+    {"type_id":  7, "response_rate_percent": 12.6, "correct": false, "answer_type": "アを選択の場合: 上記以外の解答又は無回答"},
+    {"type_id":  8, "response_rate_percent": 36.4, "correct": false, "answer_type": "イ，ウを選択しているもの。"},
+    {"type_id":  9, "response_rate_percent":  0.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  6.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "2(4)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  5.3, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 62.7, "correct": true, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 11.5, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 20.0, "correct": false, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "3(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 29.3, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 20.3, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 13.1, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 36.7, "correct": true, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "3(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 39.6, "correct": true, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 15.4, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 16.7, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 27.4, "correct": false, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "4(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  8.9, "correct": false, "answer_type": "X:ア, Y:ア"},
+    {"type_id":  2, "response_rate_percent": 17.1, "correct": false, "answer_type": "X:ア,Y:イ"},
+    {"type_id":  3, "response_rate_percent": 28.8, "correct": false, "answer_type": "X:イ,Y:ア"},
+    {"type_id":  4, "response_rate_percent": 44.5, "correct": true,  "answer_type": "X:イ,Y:イ"},
+    {"type_id":  9, "response_rate_percent":  0.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "4(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 12.9, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 13.1, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 22.2, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 50.7, "correct": true, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 1.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "5(1)",
+  "correct_condition": "次の (a) を満たしているもの。\n(a)「オームの法則」から抵抗の値を求める式を書いているもの。\n式に単位が書いてなくてもよい。また, 式については, 答えの有無や答えの正誤, 途中の計算の正誤は問わない。",
+  "correct_examples": ["5.0V ÷ 0.5A","5V ÷ 0.5A","5.0 ÷ 0.5","5 ÷ 0.5"],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 59.9, "correct": true, "answer_type": "式: (a) を満たしているもの。, 答え: 10.0，10"},
+    {"type_id":  2, "response_rate_percent": 5.2, "correct": false, "answer_type": "式: (a) を満たしているもの。, 答え: 上記以外の解答，無回答"},
+    {"type_id":  3, "response_rate_percent": 0.9, "correct": false, "answer_type": "式: (a) を満たしていないもののうち，電流を電圧で割って求めているもの。, 答え: 0.1"},
+    {"type_id":  4, "response_rate_percent": 1.5, "correct": false, "answer_type": "式: (a) を満たしていないもののうち，電流を電圧で割って求めているもの。, 答え:上記以外の解答，無回答"},
+    {"type_id":  5, "response_rate_percent": 6.9, "correct": false, "answer_type": "式: (a) を満たしていないもののうち，電圧と電流を掛けて求めているもの。, 答え: 2.5"},
+    {"type_id":  6, "response_rate_percent": 3.4, "correct": false, "answer_type": "式: (a) を満たしていないもののうち，電圧と電流を掛けて求めているもの。, 答え:上記以外の解答，無回答"},
+    {"type_id":  7, "response_rate_percent": 1.9, "correct": false, "answer_type": "式:上記以外の解答，無回答, 10.0，10"},
+    {"type_id":  9, "response_rate_percent": 4.8, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 15.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "5(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "コイルに電磁石を近づけたことで磁界が発生したから（解答類型9）",
+    "巻いてある導線のに磁石を入れると, 磁界が伝わり検流計の針が振れる（解答類型9）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  4.0, "correct": true, "answer_type": "コイルの〔中の〕 磁界 〔の向き〕 〔の大きさ〕 が変化するから。\n※「変化」 は,「大きくなったり小さくなったり」 でも可。"},
+    {"type_id":  2, "response_rate_percent": 20.3, "correct": true, "answer_type": "1 (正答) に対して, 「コイルの〔中の〕」の言葉がないもの。"},
+    {"type_id":  3, "response_rate_percent":  7.4, "correct": true, "answer_type": "1 (正答) に対して, 「磁界の大きさが大きくなる。」 又は「磁界の大きさが小さくなる。」の一方しか答えていないもの。"},
+    {"type_id":  4, "response_rate_percent": 25.5, "correct": true, "answer_type": "2 (準正答) に対して, 「磯界の大きさが大きくなる。」 又は「磁界の大ききが小さきくなる。」 の一方しか答えていないもの。"},
+    {"type_id":  5, "response_rate_percent":  0.6, "correct": false, "answer_type": "「磁界」という言葉を使わずに「電流」という言葉を使って説明しているもの。"},
+    {"type_id":  9, "response_rate_percent": 11.9, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 30.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "6(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 40.2, "correct": true, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 11.4, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent":  7.9, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 39.6, "correct": false, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent":  0.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "6(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 11.3, "correct": false, "answer_type": "X:ア"},
+    {"type_id":  2, "response_rate_percent": 30.4, "correct": true, "answer_type": "X:イ, (Y,Z):(ア,エ)"},
+    {"type_id":  3, "response_rate_percent":  0.7, "correct": false, "answer_type": "X:イ, (Y,Z):(イ,ウ)"},
+    {"type_id":  4, "response_rate_percent":  5.6, "correct": false, "answer_type": "X:イ, (Y,Z):上記以外の解答，無回答"},
+    {"type_id":  5, "response_rate_percent": 23.6, "correct": false, "answer_type": "X:ウ"},
+    {"type_id":  6, "response_rate_percent": 21.6, "correct": false, "answer_type": "X:エ, (Y,Z):(イ,ウ)"},
+    {"type_id":  7, "response_rate_percent":  5.6, "correct": false, "answer_type": "X:エ, (Y,Z):上記以外の解答，無回答"},
+    {"type_id":  8, "response_rate_percent":  0.0, "correct": false, "answer_type": "X:無回答, (Y,Z):(ア,エ)"},
+    {"type_id":  9, "response_rate_percent":  0.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "7(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 72.6, "correct": true, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 14.8, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent":  3.7, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent":  8.0, "correct": false, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "7(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 7.8, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 76.8, "correct": true, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 9.9, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 4.4, "correct": false, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 1.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "7(3)",
+  "correct_condition": "次の(a)と(b)を満たしているもの。\n(a)「皮に近い部分」「種子の多い部分」「中心部分」 など, キウイフルーツの部分 (場所)に着目している。\n(b) 疑問を示しているものや取り組もうとすることが明確なものなど, 課題を設定する表現となっている。",
+  "correct_examples": [
+    "キウイフルーツの部分（場所）によって〔どのように〕違うのだろうか。（解答類型１）",
+    "キウイフルーツの部分（場所）によって〔どのように〕違うのか説明しよう（考えよう）（考える）（調べよう）（調べる）。（解答類型１）",
+    "「皮に近い部分」，「種子の多い部分」，「中心部分」で〔どのように〕違うのだろうか。（解答類型１）",
+    "キウイフルーツの皮に近い部分でゼリーを分解する（解答類型２）"
+  ],
+  "incorrect_examples": [
+    "種子の多い部分と，皮の多い部分では分解する働きがない（解答類型９）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 33.7, "correct": true, "answer_type": "(a)と(b)を満たしているもの。"},
+    {"type_id":  2, "response_rate_percent": 24.3, "correct": true, "answer_type": "(a)を満たしているが，(b)を満たしていないもの。"},
+    {"type_id":  3, "response_rate_percent": 1.5, "correct": false, "answer_type": "(b)を満たしているが，(a)を満たしていないもの。"},
+    {"type_id":  9, "response_rate_percent": 13.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 27.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "8(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "なんたい動物（解答類型９）",
+    "節足動物（解答類型９）",
+    "恒温動物",
+    "甲骨類"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 64.0, "correct": true, "answer_type": "セキツイ動物（脊椎動物）（せきつい動物）"},
+    {"type_id":  2, "response_rate_percent": 13.9, "correct": false, "answer_type": "無セキツイ動物"},
+    {"type_id":  3, "response_rate_percent":  0.1, "correct": false, "answer_type": "魚類"},
+    {"type_id":  4, "response_rate_percent":  0.0, "correct": false, "answer_type": "魚"},
+    {"type_id":  5, "response_rate_percent":  1.6, "correct": false, "answer_type": "せきずい動物"},
+    {"type_id":  6, "response_rate_percent":  0.0, "correct": false, "answer_type": "変温動物"},
+    {"type_id":  9, "response_rate_percent": 10.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 10.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "8(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 24.1, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent":  6.7, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 11.4, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 56.4, "correct": true, "answer_type": "エ"},
+    {"type_id":  9, "response_rate_percent":  0.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Science",
+  "year": "2015",
+  "question_number": "8(3)",
+  "correct_condition": "次の (a) を満たしているもの。\n(a) 水温が高くなると, えらぶたの開閉回数が増える傾向について記述している。",
+  "correct_examples": [
+    "フナと (や) ナマズのえらぶたの開閉回数は, 水温が高くなると増える。（解答類型１）",
+    "ハゼだけでなく, フナと (や) ナマズのえらぶたの開閉温が高くなると増える。（解答類型１）",
+    "ほかの種類の魚でも水温が高くなると, えらぶたの開閉回数は増える。（解答類型２）"
+  ],
+  "incorrect_examples": [
+    "水温が変わると, えらぶたの開閉回数は変わる。（解答類型５）",
+    "どの魚もえらぶたの開閉回数が増加していくと考えられる。（解答類型５）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 1.2, "correct": true, "answer_type": "(a) を満たしており, フナと（や）ナマズについて記述しているもの。"},
+    {"type_id":  2, "response_rate_percent": 28.9, "correct": true, "answer_type": "(a) を満たしており, 「ほかの種類の魚」という記述があるもの。"},
+    {"type_id":  3, "response_rate_percent": 10.4, "correct": true, "answer_type": "(a) を満たしているが, 実験していない魚まで範囲をひろげて記述しているもの。"},
+    {"type_id":  4, "response_rate_percent": 7.7, "correct": true, "answer_type": "(a) を満たしているが, 魚に関する記述がないもの。"},
+    {"type_id":  5, "response_rate_percent": 6.2, "correct": false, "answer_type": "(a) を満たしていないもの。"},
+    {"type_id":  9, "response_rate_percent": 20.7, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 25.0, "correct": false, "answer_type": "無回答"}
+  ]
+}
+]

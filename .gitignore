@@ -1,0 +1,52 @@
+# ============================================================================
+# PRIVACY-CRITICAL: restricted micro-data must NEVER be committed.
+# Student- and school-level records are under a restricted data-use agreement
+# (MEXT/NIER data-loan program). Only code, config templates, synthetic data,
+# item-to-taxonomy mappings and disclosure-controlled aggregates are public.
+# ============================================================================
+
+# Restricted micro-data (any location)
+data/students/
+data/schools/
+data/raw_restricted/
+data/secure/
+data/processed_restricted/
+*.parquet
+*.xlsx
+*.xls
+
+# Belt and braces: any CSV that is not an explicitly allowed aggregate
+*.csv
+!data/synthetic/*.csv
+!data/mappings/*.csv
+!outputs/public/tables/*.csv
+
+# Internal-only outputs and notes
+outputs/restricted/*
+!outputs/restricted/.gitkeep
+outputs/secure_reports/*
+!outputs/secure_reports/.gitkeep
+HANDOFF.md
+NEEDS_USER_CONFIRMATION.md
+CLAUDE.md
+CLAUDE_CODE_SPEC_*.md
+paper/
+notebooks/
+
+# Official booklet transcriptions / page scans are not redistributed
+data/exams/**/*.md
+data/exams/**/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Run artifacts / editors
+*.log
+.DS_Store
+.claude/

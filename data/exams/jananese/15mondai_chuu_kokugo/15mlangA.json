@@ -1,0 +1,559 @@
+[
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "1(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  1.2, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  1.2, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  4.3, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 93.2, "correct": true, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "1(二)",
+  "correct_condition": "次の条件を満たして解答している。\n①  「成否」という言葉を，聞いて分かりやすい表現に適切に直して書いている。\n②  「この企画が」と「は，彼のさじ加減一つで決まる。」に適切に続くように，十字以内で書いている。",
+  "correct_examples": [
+    "（この企画が）成功するかしないか（は，彼のさじ加減一つで決まる。） （9字）",
+    "（この企画が）成功するか失敗するか（は，彼のさじ加減一つで決まる。）（１0字）"
+  ],
+  "incorrect_examples": [
+    " （この企画が）成か否か（は, 彼のさじ加減一つで決まる。） （4字）（解答類型３）",
+    "（この企画が） 賛成か否定か（は, 彼のさじ加減一つで決まる。） （6字）（解答類型３）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 65.6, "correct": true, "answer_type": "条件①，②を満たして解答しているもの。"},
+    {"type_id":  2, "response_rate_percent":  0.8, "correct": false, "answer_type": "条件①を満たし，条件②を満たさないで解答しているもの。"},
+    {"type_id":  3, "response_rate_percent": 14.0, "correct": false, "answer_type": "条件②を満たし，条件①を満たさないで解答しているもの。"},
+    {"type_id":  9, "response_rate_percent":  7.9, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 11.7, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "2(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  7.9, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  9.1, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 80.2, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  2.6, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "2(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 84.0, "correct": true, "answer_type": "Ⓐの欄に４，Ⓑの欄に２と解答しているもの"},
+    {"type_id":  9, "response_rate_percent": 15.8, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "3(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 58.9, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 14.6, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 13.4, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 12.6, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "3(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 2.0, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 5.2, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 3.7, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 89.0, "correct": true, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "3(三)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  2.6, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 90.1, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  3.9, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  3.0, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "4(一)",
+  "correct_condition": "次の条件を満たして解答している。\n① 棒グラフの <span style=\"background-color:gray\">　　</span>の部分の変化について適切に取り上げて書いている。\n② 【田村さんが書いた文章】の書き方を参考にして，15字以内で書いている。",
+  "correct_examples": ["六十五歳以上の人口が増えていく（15字）\n※「六十五」は，六五や65と書いてもよい。"],
+  "incorrect_examples": [
+    "六十五歳以上のグラフが増える（14字）（解答類型2）",
+    "高齢者の人口が増加（9字）（解答類型2）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 68.1, "correct": true, "answer_type": "条件①，②を満たして解答しているもの"},
+    {"type_id":  2, "response_rate_percent": 12.5, "correct": false, "answer_type": "条件①を満たし，②を満たさないて解答しているもの"},
+    {"type_id":  3, "response_rate_percent":  5.9, "correct": false, "answer_type": "条件②を満たし，①を満たさないて解答しているもの"},
+    {"type_id":  9, "response_rate_percent":  9.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  4.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "5(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  1.5, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  2.2, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 93.8, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  2.3, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "6(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 71.8, "correct": true, "answer_type": "①の欄: １, ②の欄: ４"},
+    {"type_id":  9, "response_rate_percent": 28.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "6(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  3.1, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 87.4, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  6.2, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  3.0, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "7(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  5.8, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  7.6, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 71.2, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 14.7, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "7(二)",
+  "correct_condition": "次の条件を満たして解答している。\n① 【要望】から，放課後も花壇に水やりを行ってはどうかという内容を適切に取り上げて書いている。\n② 「という要望について回答します。」に適切に続くように，十八字以内で書いている。",
+  "correct_examples": [
+    "放課後も花壇に水やりを行ってほしい （という要望について回答します。）（17字）",
+    "花壇に水やりを放課後も行ってはどうか（という要望について回答します。）（18字）",
+    "放課後も水やりをしてほしい（という要望について回答します。）（13字）"
+  ],
+  "incorrect_examples": [
+    "放課後にもしてほしい（10字）（解答類型３）",
+    "毎朝の花壇の水やりだけでは足りない（17字）（解答類型３）"
+  ],
+    
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 67.0, "correct": true, "answer_type": ""},
+    {"type_id":  2, "response_rate_percent":  0.4, "correct": false, "answer_type": ""},
+    {"type_id":  3, "response_rate_percent": 23.0, "correct": false, "answer_type": ""},
+    {"type_id":  9, "response_rate_percent":  1.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  8.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "8(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  5.0, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  6.1, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  3.3, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 85.0, "correct": true, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "8(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 76.5, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 15.2, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  3.6, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  4.0, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(一)1",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 88.7, "correct": true, "answer_type": "秒速"},
+    {"type_id":  2, "response_rate_percent":  6.8, "correct": false, "answer_type": "「秒速」のうち「秒」だけ正しく解答"},
+    {"type_id":  3, "response_rate_percent":  1.5, "correct": false, "answer_type": "「秒速」のうち「速」だけ正しく解答"},
+    {"type_id":  9, "response_rate_percent":  0.9, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  2.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(一)2",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 72.5, "correct": true, "answer_type": "縮尺"},
+    {"type_id":  2, "response_rate_percent":  9.1, "correct": false, "answer_type": "「縮尺」のうち「縮」だけ正しく解答"},
+    {"type_id":  3, "response_rate_percent":  3.8, "correct": false, "answer_type": "「縮尺」のうち「尺」だけ正しく解答"},
+    {"type_id":  9, "response_rate_percent":  4.7, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  9.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(一)3",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 71.5, "correct": true, "answer_type": "余（った）"},
+    {"type_id":  9, "response_rate_percent": 13.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 15.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(二)1",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 78.7, "correct": true, "answer_type": "しょうさい"},
+    {"type_id":  2, "response_rate_percent":  0.4, "correct": false, "answer_type": "「しょうさい」のうち「しょう」だけ正しく解答"},
+    {"type_id":  3, "response_rate_percent": 11.6, "correct": false, "answer_type": "「しょうさい」のうち「さい」だけ正しく解答"},
+    {"type_id":  9, "response_rate_percent":  4.4, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  4.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(二)2",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "せんさい（解答類型３）",
+    "せいさい（解答類型３）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 94.2, "correct": true, "answer_type": "そで"},
+    {"type_id":  9, "response_rate_percent":  4.6, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(二)3",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 97.3, "correct": true, "answer_type": "の（る）"},
+    {"type_id":  9, "response_rate_percent":  1.5, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(三)ア",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 97.7, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  0.9, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  0.4, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  0.5, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(三)イ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 28.0, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 11.2, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  3.8, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 56.0, "correct": true, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(三)ウ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  7.6, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  0.6, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 84.3, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  6.9, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.7, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(三)エ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 71.2, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 15.8, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  4.0, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  8.1, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(三)オ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  3.1, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 20.5, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 49.5, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 26.1, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.7, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(三)カ",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  3.8, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 87.1, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  7.0, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  1.2, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(四)①",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 22.8, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  9.3, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 63.1, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  3.9, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(四)②",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 34.7, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  6.9, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 21.8, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 35.6, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(五)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  1.9, "correct": false, "answer_type": "㋐"},
+    {"type_id":  2, "response_rate_percent":  5.5, "correct": false, "answer_type": "㋑"},
+    {"type_id":  3, "response_rate_percent":  5.7, "correct": false, "answer_type": "㋒"},
+    {"type_id":  4, "response_rate_percent": 86.1, "correct": true, "answer_type": "㋓"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(六)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 22.1, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 58.5, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 10.4, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  7.9, "correct": false, "answer_type": "４"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(七)1",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  2.9, "correct": false, "answer_type": "㋐"},
+    {"type_id":  2, "response_rate_percent":  5.5, "correct": false, "answer_type": "㋑"},
+    {"type_id":  3, "response_rate_percent": 75.7, "correct": true, "answer_type": "㋒"},
+    {"type_id":  4, "response_rate_percent": 14.5, "correct": false, "answer_type": "㋓"},
+    {"type_id":  9, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language A",
+  "year": "2015",
+  "question_number": "9(七)2",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 67.2, "correct": true, "answer_type": "竹取物語"},
+    {"type_id":  9, "response_rate_percent": 23.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  9.7, "correct": false, "answer_type": "無回答"}
+  ]
+}
+]

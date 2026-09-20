@@ -1,0 +1,310 @@
+[
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "1(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 56.7, "correct": true, "answer_type": "0.7"},
+    {"type_id":  2, "response_rate_percent":  0.3, "correct": false, "answer_type": "1.43など，300÷210を計算して割合を解答しているもの。"},
+    {"type_id":  3, "response_rate_percent":  1.2, "correct": false, "answer_type": "0.18や0.17など，55÷300，53÷300，52÷300，50÷300のいずれかを計算して割合を解答しているもの。"},
+    {"type_id":  4, "response_rate_percent":  4.3, "correct": false, "answer_type": "210"},
+    {"type_id":  5, "response_rate_percent":  1.6, "correct": false, "answer_type": "52.5"},
+    {"type_id": 99, "response_rate_percent": 25.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 10.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "1(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 44.7, "correct": true, "answer_type": "$\\frac{1}{12}$"},
+    {"type_id":  2, "response_rate_percent":  7.8, "correct": false, "answer_type": "$\\frac{1}{24}$"},
+    {"type_id":  3, "response_rate_percent":  4.6, "correct": false, "answer_type": "$\\frac{1}{2}$"},
+    {"type_id":  4, "response_rate_percent":  7.0, "correct": false, "answer_type": "$\\frac{1}{6}$"},
+    {"type_id":  5, "response_rate_percent": 11.6, "correct": false, "answer_type": "$\\frac{1}{4}$"},
+    {"type_id":  6, "response_rate_percent":  1.7, "correct": false, "answer_type": "$\\frac{1}{16}$"},
+    {"type_id":  7, "response_rate_percent":  1.5, "correct": false, "answer_type": "整数の値を解答しているもの。"},
+    {"type_id": 99, "response_rate_percent": 14.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  6.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "1(3)",
+  "correct_condition": "",
+  "correct_examples": [
+    "全校の回答用紙９０枚をくじにする場合は全部で９０通りの出方があり，Ｆが選ばれるときは，場合の数が２７通りなので確率は\\frac{3}{10}である。また，１年生の回答用紙５０枚だけをくじにする場合は全部で５０通りの出方があり，Ｆが選ばれるときは，場合の数が２０通りなので確率は\\frac{2}{5}である。２つの場合の確率を比べると，\\frac{3}{10}より\\frac{2}{5}の方が大きい。よって，全校の回答用紙９０枚をくじにする場合よりも１年生の回答用紙５０枚だけをくじにする場合の方がＦが選ばれやすい。（解答類型１）"
+  ],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  8.5, "correct": true, "answer_type": "(a)，(b)について記述しているもの。"},
+    {"type_id":  2, "response_rate_percent":  3.5, "correct": true, "answer_type": "(a)のみを記述しているもの。"},
+    {"type_id":  3, "response_rate_percent": 20.1, "correct": true, "answer_type": "(a)についての記述が十分でなく，(b)について記述しているもの。"},
+    {"type_id":  4, "response_rate_percent":  5.1, "correct": true, "answer_type": "(a)についての記述が十分でなく，(b)について記述していないもの。"},
+    {"type_id":  5, "response_rate_percent":  6.4, "correct": false, "answer_type": "a)について，全校の回答用紙をくじにする場合か１年生の回答用紙だけをくじにする場合のどちらか一方を記述し，(b)について記述しているもの。"},
+    {"type_id":  6, "response_rate_percent":  4.4, "correct": false, "answer_type": "(a)について，全校の回答用紙をくじにする場合か１年生の回答用紙だけをくじにする場合のどちらか一方を記述し，(b)について記述していないもの。"},
+    {"type_id":  7, "response_rate_percent":  0.0, "correct": false, "answer_type": "場合の数を用いて記述しているもの。"},
+    {"type_id":  8, "response_rate_percent":  4.0, "correct": false, "answer_type": "Ｆの順位を用いて記述しているもの。"},
+    {"type_id":  9, "response_rate_percent":  8.2, "correct": false, "answer_type": "(a)について，確率または場合の数の数値や用語に誤りがあるもの。"},
+    {"type_id": 99, "response_rate_percent": 15.5, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 24.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "2(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 89.7, "correct": true, "answer_type": "28"},
+    {"type_id":  2, "response_rate_percent":  0.3, "correct": false, "answer_type": "10 （はじめの数）"},
+    {"type_id": 99, "response_rate_percent":  5.7, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  4.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "2(2)",
+  "correct_condition": "（正答の条件）\n＜$4 (n - 3)$ と計算している場合＞\n次の(a)，(b)について記述している。\n(a)$n - 3$ は整数だから，\n(b) $4 (n - 3)$ は4の倍数である。\n＜$4n - 12$ と計算している場合＞\n次の(c)，(d)について記述している。\n(c) $4n$，12が4の倍数で，4の倍数の差は4の倍数だから，\n(d) $4n - 12$ は4の倍数である。",
+  "correct_examples": [
+    "$4 (n -3)$\n$n - 3$ は整数だから，$4 (n -3)$ は4の倍数である。\nしたがって，はじめの数としてどんな整数を入れても，計算結果はいつでも4の倍数である。（解答類型１）",
+    "$4n - 12$\n$4n$，12が4の倍数で，4の倍数の差は4の倍数だから，$4n - 12$ は4の倍数である。\nしたがって，はじめの数としてどんな整数を入れても，計算結果はいつでも4の倍数である。（解答類型６）"
+  ],
+  "incorrect_examples": [
+    "$(n - 4) \\times 3 + n = 4n （解答類型99）", 
+    "$(n - 4) times 3 + n = 3n -12 + n = 4n - 12 = 4 (n - 12)$（解答類型99）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 14.3, "correct": true, "answer_type": "$4 (n - 3)$の場合: (a)，(b)について記述しているもの。"},
+    {"type_id":  2, "response_rate_percent":  0.1, "correct": true, "answer_type": "$4 (n - 3)$の場合: (a)のみを記述しているもの。"},
+    {"type_id":  3, "response_rate_percent":  6.2, "correct": true, "answer_type": "$4 (n - 3)$の場合: (b)のみを記述しているもの。"},
+    {"type_id":  4, "response_rate_percent":  1.2, "correct": true, "answer_type": "$4 (n - 3)$の場合: (a)，(b)について記述していないもの。"},
+    {"type_id":  5, "response_rate_percent":  0.1, "correct": false, "answer_type": "$4 (n - 3)$の場合: (a)，(b)の記述に誤りがあるもの。"},
+    {"type_id":  6, "response_rate_percent":  3.7, "correct": true, "answer_type": "$4n - 12$の場合: (c)，(d)について記述しているもの。"},
+    {"type_id":  7, "response_rate_percent":  0.3, "correct": true, "answer_type": "$4n - 12$の場合: (c)のみを記述しているもの。"},
+    {"type_id":  8, "response_rate_percent": 12.8, "correct": true, "answer_type": "$4n - 12$の場合: (d)のみを記述しているもの。"},
+    {"type_id":  9, "response_rate_percent":  8.5, "correct": false, "answer_type": "$4n - 12$の場合: (c)，(d)について記述していないもの。"},
+    {"type_id": 10, "response_rate_percent":  0.1, "correct": false, "answer_type": "$4n - 12$の場合: (c)，(d)の記述に誤りがあるもの。"},
+    {"type_id": 99, "response_rate_percent": 28.4, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 24.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "2(3)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 57.3, "correct": true, "answer_type": "アを選択し，４，２ のいずれかを解答しているもの。"},
+    {"type_id":  2, "response_rate_percent": 11.7, "correct": true, "answer_type": "イを選択し，２ と解答しているもの。"},
+    {"type_id":  3, "response_rate_percent":  6.3, "correct": false, "answer_type": "ア，イのいずれかを選択し，６ と解答しているもの。"},
+    {"type_id":  4, "response_rate_percent": 19.7, "correct": false, "answer_type": "アを選択し，４，２，６以外の数を解答しているもの。または，イを選択し，２，６以外の数を解答しているもの。"},
+    {"type_id":  5, "response_rate_percent":  4.0, "correct": false, "answer_type": "ア，イのいずれかを選択し，無解答"},
+    {"type_id": 99, "response_rate_percent":  0.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "3(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 68.3, "correct": true, "answer_type": "ア （列車の速さ）"},
+    {"type_id":  2, "response_rate_percent":  6.3, "correct": false, "answer_type": "イ （列車の出発時刻）"},
+    {"type_id":  3, "response_rate_percent":  6.7, "correct": false, "answer_type": "ウ （列車の到着時刻）"},
+    {"type_id":  4, "response_rate_percent": 18.3, "correct": false, "answer_type": "エ （列車の走行距離）"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "3(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 78.2, "correct": true, "answer_type": "①に２ と解答し，②に４ と解答しているもの。"},
+    {"type_id":  2, "response_rate_percent":  2.4, "correct": false, "answer_type": "上記１以外で，①に２ と解答しているもの。"},
+    {"type_id":  3, "response_rate_percent":  2.4, "correct": false, "answer_type": "上記１以外で，②に４ と解答しているもの。"},
+    {"type_id":  4, "response_rate_percent":  0.5, "correct": false, "answer_type": "①に４ と解答し，②に２ と解答しているもの。"},
+    {"type_id":  5, "response_rate_percent":  1.4, "correct": false, "answer_type": "上記４以外で，①に４ と解答しているもの。"},
+    {"type_id":  6, "response_rate_percent":  0.5, "correct": false, "answer_type": "上記４以外で，②に２ と解答しているもの。"},
+    {"type_id":  7, "response_rate_percent":  0.0, "correct": false, "answer_type": "①，②のいずれかに，２ と４ の両方を解答しているもの。"},
+    {"type_id":  8, "response_rate_percent":  0.8, "correct": false, "answer_type": "①または②に１０，３０，５２ のいずれかを解答しているもの。"},
+    {"type_id": 99, "response_rate_percent":  7.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  6.7, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "3(3)",
+  "correct_condition": "次の(a)，(b)または(a)，(c)について記述しているもの。\n(a) 列車アと列車エのグラフのy 座標が６である点に着目すること。\n(b) 上記(a)に対応するx の値の差を求めること。\n(c) 上記(a)に対応する２点間のx 軸方向の距離を読むこと。",
+  "correct_examples": [
+    "列車アと列車エの２つのグラフについて，$y$ の値が６のときの $x$ の値の差を求める。(解答類型１)",
+    "列車アと列車エの２つのグラフについて，$y$ 座標が６のときの２点間の $x$ 軸方向の距離を読む。(解答類型４)"
+  ],
+  "incorrect_examples": [
+    "列車アと列車エについて，６ｋｍの地点における２つの列車の通過時刻の差を求める。(解答類型６)",
+    "２つのグラフの６ｋｍのときを見る。(解答類型９)",
+    "列車アと列車エのグラフを見ればわかる。(解答類型１２)"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  1.7, "correct": true, "answer_type": "(a)，(b)について記述しているもの"},
+    {"type_id":  2, "response_rate_percent":  0.2, "correct": true, "answer_type": "(a)について，$y$ を用いた記述がなく，(b)について記述しているもの。"},
+    {"type_id":  3, "response_rate_percent":  9.1, "correct": true, "answer_type": "(b)についての記述が十分でなく，(a)について記述しているもの。"},
+    {"type_id":  4, "response_rate_percent":  0.2, "correct": true, "answer_type": "(a)，(c)について記述しているもの。"},
+    {"type_id":  5, "response_rate_percent":  0.1, "correct": true, "answer_type": "(a)について，$y$ を用いた記述がなく，(c)について記述しているもの。"},
+    {"type_id":  6, "response_rate_percent":  2.6, "correct": true, "answer_type": "(c)についての記述が十分でなく，(a)について記述しているもの。"},
+    {"type_id":  7, "response_rate_percent": 11.1, "correct": false, "answer_type": "(a)について，$y$ を用いた記述がなく，(b)についての記述が十分でないもの。"},
+    {"type_id":  8, "response_rate_percent":  3.7, "correct": false, "answer_type": "(a)について，y を用いた記述がなく，(c)についての記述が十分でないもの。"},
+    {"type_id":  9, "response_rate_percent": 16.0, "correct": false, "answer_type": "(a)のみを記述しているもの。（(a)について，$y$ を用いた記述がないものを含む。）"},
+    {"type_id": 10, "response_rate_percent":  3.4, "correct": false, "answer_type": "(b)のみを記述しているもの。（(b)についての記述が十分でないものを含む。）"},
+    {"type_id": 11, "response_rate_percent":  0.0, "correct": false, "answer_type": "(c)のみを記述しているもの。（(c)についての記述が十分でないものを含む。）"},
+    {"type_id": 12, "response_rate_percent": 12.0, "correct": false, "answer_type": "グラフを用いることについて記述しているが，(a)，(b)，(c)について記述していないもの。"},
+    {"type_id": 99, "response_rate_percent":  7.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 32.7, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "4(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 56.0, "correct": true, "answer_type": "ア （ＥＢ＝ＦＤ）"},
+    {"type_id":  2, "response_rate_percent":  9.6, "correct": false, "answer_type": "イ （ＥＤ＝ＥＦ）"},
+    {"type_id":  3, "response_rate_percent": 25.3, "correct": false, "answer_type": "ウ （ＯＥ＝ＯＦ）"},
+    {"type_id":  4, "response_rate_percent":  8.5, "correct": false, "answer_type": "エ （ＡＥ＝ＣＦ）"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.7, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "4(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 43.3, "correct": true, "answer_type": "ウを選択: ②，③より，ＯＡ＋ＡＥ＝ＯＣ＋ＣＦ ……④ と解答しているもの。（ＯＥ＝ＯＦが導けるものを含む。）"},
+    {"type_id":  2, "response_rate_percent":  9.2, "correct": false, "answer_type": "ウを選択: 上記１以外を解答しているもの。"},
+    {"type_id":  3, "response_rate_percent":  7.2, "correct": false, "answer_type": "ウを選択: 無解答"},
+    {"type_id":  4, "response_rate_percent":  0.0, "correct": true, "answer_type": "エを選択: ＯＥ＝ＯＦが成り立つ根拠を記述し，ＯＥ＝ＯＦ ……⑤ と解答しているもの。"},
+    {"type_id":  5, "response_rate_percent":  5.2, "correct": false, "answer_type": "エを選択: 上記４以外を解答しているもの。"},
+    {"type_id":  6, "response_rate_percent":  4.4, "correct": false, "answer_type": "エを選択: 無解答"},
+    {"type_id":  7, "response_rate_percent": 24.2, "correct": false, "answer_type": "ア，イ，オのいずれかを選択しているもの。"},
+    {"type_id": 99, "response_rate_percent":  0.4, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  6.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "4(3)",
+  "correct_condition": "「○○ならば，◇◇になる。」という形で，次の(a)，(b)の条件を満たし，成り立つ事柄を記述しているもの。\n(a) ○○が，「四角形ＡＢＣＤが正方形」である。\n(b) ◇◇が，「四角形ＥＢＦＤはひし形」である。",
+  "correct_examples": [
+    "例１ 四角形ＡＢＣＤが正方形ならば，四角形ＥＢＦＤはひし形になる。（解答類型１）",
+    "例２ 四角形ＡＢＣＤが正方形ならば，四角形ＥＢＦＤは対角線が垂直に交わる平行四辺形になる。（解答類型４）"
+  ],
+  "incorrect_examples": [
+    "四角形ＡＢＣＤが正方形ならば，四角形ＥＢＦＤは正方形になる。（解答類型７）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 36.6, "correct": true, "answer_type": "(a)，(b)の条件を満たして記述しているもの。"},
+    {"type_id":  2, "response_rate_percent":  2.7, "correct": true, "answer_type": "上記１について，(a)に関する記述が十分でないもの，または(b)に関する記述が十分でないもの。"},
+    {"type_id":  3, "response_rate_percent":  1.2, "correct": false, "answer_type": "(a)に関する記述がなく，(b)の条件を満たして記述しているもの。((b)に関する記述が十分でないものを含む。)"},
+    {"type_id":  4, "response_rate_percent":  3.6, "correct": true, "answer_type": "(a)の条件を満たし，四角形ＥＢＦＤについて(b)以外に成り立つ事柄を記述しているもの。"},
+    {"type_id":  5, "response_rate_percent":  0.4, "correct": true, "answer_type": "上記４について，(a)に関する記述が十分でないもの，または四角形ＥＢＦＤについて(b)以外に成り立つ事柄に関する記述が十分でないもの。"},
+    {"type_id":  6, "response_rate_percent":  1.2, "correct": false, "answer_type": "(a)に関する記述がなく，四角形ＥＢＦＤについて(b)以外に成り立つ事柄を記述しているもの。((b)以外に成り立つ事柄に関する記述が十分でないものを含む。)"},
+    {"type_id":  7, "response_rate_percent": 21.3, "correct": false, "answer_type": "(a)の条件を満たし，成り立たない事柄を記述しているもの。((a)に関する記述が十分でないものを含む。)"},
+    {"type_id":  8, "response_rate_percent":  1.3, "correct": false, "answer_type": "上記７について，(a)に関する記述がないもの。"},
+    {"type_id": 99, "response_rate_percent":  7.7, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 24.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "5(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 13.6, "correct": true, "answer_type": "$\\frac{560}{3500} \\times 100$"},
+    {"type_id":  2, "response_rate_percent":  3.3, "correct": true, "answer_type": "16など，上記１を計算して百分率を解答しているもの。"},
+    {"type_id":  3, "response_rate_percent": 20.1, "correct": false, "answer_type": "$\\frac{3500}{560}$"},
+    {"type_id":  4, "response_rate_percent":  0.1, "correct": false, "answer_type": "0.16など，上記３を計算して数値を解答しているもの。"}, 
+    {"type_id":  5, "response_rate_percent":  0.7, "correct": false, "answer_type": "$\\frac{3500}{560} \\times 100$ （625など，$\\frac{3500}{560} \\times 100$ を計算して数値を解答しているものを含む。）"},
+    {"type_id":  6, "response_rate_percent":  7.5, "correct": false, "answer_type": "$\\frac{3500}{560}$ （0.625など，$\\frac{3500}{560}$ を計算して数値を解答しているものを含む。）"},
+    {"type_id":  7, "response_rate_percent":  2.6, "correct": false, "answer_type": "上記１，２，５以外で，$\\frac{y}{x} \\times 100$ の$x$，$y$ に3500，3200，2940,560のいずれかを用いて解答しているもの。（それを計算して数値を解答しているものを含む。）"},
+    {"type_id":  8, "response_rate_percent":  6.9, "correct": false, "answer_type": "上記３，４，６以外で，$\\frac{y}{x}$ の$x$，$y$ に3500，3200，2940,560のいずれかを用いて解答しているもの。（それを計算して数値を解答しているものを含む。）"},
+    {"type_id": 99, "response_rate_percent": 21.8, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 23.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics B",
+  "year": "2018",
+  "question_number": "5(2)",
+  "correct_condition": "イを選択し，次の(a)，(b)のいずれかについて記述しているもの。\n(a) 文字 $a$（通常料金）を使って団体料金の10人分が通常料金の何人分にあたるかを表した式に，$a$ が含まれていないこと。\n(b) 文字 $a$（通常料金）を使って団体料金の10人分が通常料金の何人分にあたるかを求めた計算過程で，$a$ が消去されること。",
+  "correct_examples": [
+    "通常料金 $a$ について，団体料金の10人分が通常料金の何人分にあたるかを表す式に，$a$ が含まれていないので，通常料金が変わっても，団体料金の10人分が通常料金の何人分にあたるかは変わらない。（解答類型１）",
+    "通常料金 $a$ について，団体料金の10人分が通常料金の何人分にあたるかを求める計算過程で$a$ がなくなるので，通常料金が変わっても，団体料金の10人分が通常料金の何人分にあたるかは変わらない。（解答類型４）"
+  ],
+  "incorrect_examples": [
+    "通常料金の９人分である。（解答類型６）",
+    "１０人以上で利用すると，どのプランでも団体料金は通常料金の１０％引きになるから。（解答類型８）",
+    "通常料金が変われば団体料金の１０人分が通常料金の何人分にあたるかも変わる。（解答類型１０）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  0.3, "correct": true, "answer_type": "イを選択: (a)について記述しているもの。(結論がなくてもよい。以下同様。)"},
+    {"type_id":  2, "response_rate_percent":  0.0, "correct": true, "answer_type": "イを選択: (a)について，計算結果に着目していることについての記述が十分でなく，a が含まれていないことについて記述しているもの。"},
+    {"type_id":  3, "response_rate_percent": 10.2, "correct": true, "answer_type": "イを選択: (a)について，計算結果が一定であることを記述しているもの。"},
+    {"type_id":  4, "response_rate_percent":  0.3, "correct": true, "answer_type": "イを選択: (b)について記述しているもの。"},
+    {"type_id":  5, "response_rate_percent":  0.0, "correct": true, "answer_type": "イを選択: (b)について，計算過程に着目していることについての記述が十分でなく，a が消去されることについて記述しているもの。"},
+    {"type_id":  6, "response_rate_percent": 10.6, "correct": false, "answer_type": "イを選択: (a)，(b)についての記述はないが，団体料金の１０人分が通常料金の何人分にあたるかや通常料金に着目して記述しているもの。"},
+    {"type_id":  7, "response_rate_percent":  6.8, "correct": false, "answer_type": "イを選択: 選択肢イに当たる事柄のみを記述しているもの。"},
+    {"type_id":  8, "response_rate_percent": 15.2, "correct": false, "answer_type": "イを選択: 上記以外の解答"},
+    {"type_id":  9, "response_rate_percent": 15.3, "correct": false, "answer_type": "イを選択: 無解答"},
+    {"type_id": 10, "response_rate_percent": 34.4, "correct": false, "answer_type": "アを選択しているもの。"},
+    {"type_id": 99, "response_rate_percent":  0.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  6.5, "correct": false, "answer_type": "無回答"}
+  ]
+}
+]

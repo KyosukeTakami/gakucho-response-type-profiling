@@ -1,0 +1,662 @@
+[
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "1(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 94.7, "correct": true, "answer_type": "-18"},
+    {"type_id":  2, "response_rate_percent":  0.0, "correct": false, "answer_type": "0"},
+    {"type_id":  3, "response_rate_percent":  3.4, "correct": false, "answer_type": "-22"},
+    {"type_id":  4, "response_rate_percent":  0.0, "correct": false, "answer_type": "-40"},
+    {"type_id":  5, "response_rate_percent":  0.3, "correct": false, "answer_type": "18"},
+    {"type_id":  6, "response_rate_percent":  0.1, "correct": false, "answer_type": "22"},
+    {"type_id": 99, "response_rate_percent":  1.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "1(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": ["1, 2, 3, 6 （解答類型99）", "6, 12, 18, … （解答類型99）"],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 69.7, "correct": true, "answer_type": "6, -6"},
+    {"type_id":  2, "response_rate_percent":  1.3, "correct": false, "answer_type": "6"},
+    {"type_id":  3, "response_rate_percent":  1.9, "correct": false, "answer_type": "-6"},
+    {"type_id": 99, "response_rate_percent": 20.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  7.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "1(3)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 69.3, "correct": true, "answer_type": "-50"},
+    {"type_id":  2, "response_rate_percent": 18.8, "correct": false, "answer_type": "50"},
+    {"type_id":  3, "response_rate_percent":  4.9, "correct": false, "answer_type": "-20"},
+    {"type_id":  4, "response_rate_percent":  1.9, "correct": false, "answer_type": "20"},
+    {"type_id": 99, "response_rate_percent":  4.2, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "1(4)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  6.3, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 54.8, "correct": true, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent":  6.5, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 32.2, "correct": false, "answer_type": "エ"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.1, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "2(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "$3a + b \\geq 15$ （解答類型６）",
+    "$3a + b \\leq 15$ （解答類型６）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 42.1, "correct": true, "answer_type": "$3a + 4b \\geq 15$"},
+    {"type_id":  2, "response_rate_percent": 13.6, "correct": false, "answer_type": "$3a + 4b > 15"},
+    {"type_id":  3, "response_rate_percent": 9.7, "correct": false, "answer_type": "$3a + 4b = 15"},
+    {"type_id":  4, "response_rate_percent": 8.1, "correct": false, "answer_type": "$3a + 4b \\leq 15"},
+    {"type_id":  5, "response_rate_percent": 2.1, "correct": false, "answer_type": "$3a + 4b < 15"},
+    {"type_id":  6, "response_rate_percent": 10.8, "correct": false, "answer_type": "上記１，２，４，５以外で不等式を解答しているもの。"},
+    {"type_id": 99, "response_rate_percent": 5.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 8.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "2(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 91.3, "correct": true, "answer_type": "$2ab$"},
+    {"type_id":  2, "response_rate_percent": 0.8, "correct": false, "answer_type": "$2a^{2}b$"},
+    {"type_id":  3, "response_rate_percent": 1.2, "correct": false, "answer_type": "$2a^{3}b$"},
+    {"type_id":  4, "response_rate_percent": 0.8, "correct": false, "answer_type": "$2b$"},
+    {"type_id": 99, "response_rate_percent": 3.5, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 2.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "2(3)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 79.1, "correct": true, "answer_type": "11"},
+    {"type_id":  2, "response_rate_percent": 5.5, "correct": false, "answer_type": "-5"},
+    {"type_id":  3, "response_rate_percent": 2.4, "correct": false, "answer_type": "-3"},
+    {"type_id":  4, "response_rate_percent": 0.4, "correct": false, "answer_type": "-4"},
+    {"type_id":  5, "response_rate_percent": 2.0, "correct": false, "answer_type": "解答にa またはb といった文字が含まれているもの。（a とb 両方を含む式を含む。）"},
+    {"type_id": 99, "response_rate_percent": 5.9, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 4.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "2(4)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 49.2, "correct": true, "answer_type": "$\\frac{2S}{h}$"},
+    {"type_id":  2, "response_rate_percent": 1.7, "correct": false, "answer_type": "$2S - h$"},
+    {"type_id":  3, "response_rate_percent": 2.7, "correct": false, "answer_type": "$2Sh$"},
+    {"type_id":  4, "response_rate_percent": 2.1, "correct": false, "answer_type": "$\\frac{S}{2h}$"},
+    {"type_id":  5, "response_rate_percent": 7.2, "correct": false, "answer_type": "$\\frac{1}{2}Sh$"},
+    {"type_id":  6, "response_rate_percent": 0.9, "correct": false, "answer_type": "$S-\\frac{1}{2}h$"},
+    {"type_id":  7, "response_rate_percent": 1.7, "correct": false, "answer_type": "$\\frac{S}{h}$"},
+    {"type_id":  8, "response_rate_percent": 0.7, "correct": false, "answer_type": "$\\frac{h}{S}$"},
+    {"type_id": 99, "response_rate_percent": 19.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 14.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "3(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 64.8, "correct": true, "answer_type": "ア（両辺に３をたしても等式は成り立つ。）"},
+    {"type_id":  2, "response_rate_percent": 11.1, "correct": false, "answer_type": "イ（両辺から３をひいても等式は成り立つ。）"},
+    {"type_id":  3, "response_rate_percent": 12.3, "correct": false, "answer_type": "ウ（両辺に３をかけても等式は成り立つ。）"},
+    {"type_id":  4, "response_rate_percent": 11.2, "correct": false, "answer_type": "エ（両辺を３でわっても等式は成り立つ。）"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "3(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": ["5（解答類型99）"],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 88.2, "correct": true, "answer_type": "(x =) 15"},
+    {"type_id":  2, "response_rate_percent": 0.2, "correct": false, "answer_type": "(x =) \\frac{80}{3}"},
+    {"type_id":  3, "response_rate_percent": 0.1, "correct": false, "answer_type": "(x =) \\frac{3}{5}"},
+    {"type_id":  4, "response_rate_percent": 0.1, "correct": false, "answer_type": "(x =) 19"},
+    {"type_id": 99, "response_rate_percent": 6.5, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 4.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "3(3)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 80.4, "correct": true, "answer_type": "$(x =) 4$, $(y =) 5$"},
+    {"type_id":  2, "response_rate_percent": 7.9, "correct": false, "answer_type": "$(x =) 4$, $(y =) $□ （□は５以外の数，または無解答）"},
+    {"type_id":  3, "response_rate_percent": 0.6, "correct": false, "answer_type": "$(x =)$□, $(y =) 5$ （□は4以外の数，または無解答）"},
+    {"type_id":  4, "response_rate_percent": 0.1, "correct": false, "answer_type": "$(x =) 5$, $(y =) 4$"},
+    {"type_id":  5, "response_rate_percent": 1.1, "correct": false, "answer_type": "$(x =) 6$, $(y =) $□ （□は５以外の数，または無解答）"},
+    {"type_id":  6, "response_rate_percent": 0.7, "correct": false, "answer_type": "$(x =) \\frac{3}{2}$, $(y =) $□ （□は５以外の数，または無解答）"},
+    {"type_id": 99, "response_rate_percent": 4.9, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 4.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "3(4)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 75.6, "correct": true, "answer_type": "ウを選択し，$200x + 120y =2160$ …［1］ と解答しているもの。（同値な式を含む。以下同様。）"},
+    {"type_id":  2, "response_rate_percent": 8.8, "correct": false, "answer_type": "ウを選択し，式［1］以外を解答しているもの。"},
+    {"type_id":  3, "response_rate_percent": 3.5, "correct": false, "answer_type": "ウを選択し，無解答"},
+    {"type_id":  4, "response_rate_percent": 0.0, "correct": true, "answer_type": "イを選択し，$x - y =6$ …［2］ と解答しているもの。または，エを選択し，$200x - 120y = 1440$ …［3］と解答しているもの。"},
+    {"type_id":  5, "response_rate_percent": 3.8, "correct": false, "answer_type": "ア，イ，エのいずれかを選択し，式［1］を解答しているもの。"},
+    {"type_id":  6, "response_rate_percent": 3.2, "correct": false, "answer_type": "アを選択し，式［1］以外を解答しているもの。または，イを選択し，式［1］，［2］以外を解答しているもの。または，エを選択し，式［1］，［3］以外を解答しているもの。"},
+    {"type_id":  7, "response_rate_percent": 4.4, "correct": false, "answer_type": "ア，イ，エのいずれかを選択し，無解答"},
+    {"type_id":  8, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記１，５以外で，式［1］を解答しているもの。"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "4(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 67.5, "correct": true, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 24.4, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent":  5.7, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent":  2.1, "correct": false, "answer_type": "エ"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "4(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 7.0, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 25.2, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 11.5, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 55.6, "correct": true, "answer_type": "エ"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.7, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "4(3)",
+  "correct_condition": "",
+  "correct_examples": [  ],
+  "incorrect_examples": [
+    "![18mmathA_p49_1.png](18mmathA_p49_1.png)（解答類型３）",
+    "![18mmathA_p49_3.png](18mmathA_p49_3.png)（解答類型５）",
+    "![18mmathA_p50_1.png](18mmathA_p50_1.png)（解答類型６）",
+    "![18mmathA_p50_2.png](18mmathA_p50_2.png)（解答類型６）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 66.6, "correct": true, "answer_type": "下の図の位置に，長方形ＡＢＣＤを点Ａを中心として時計回りに９０°だけ回転移動した図形をかいているもの。\n（図をかくための線分や，線の多少のゆがみは不問。以下同様。）![18mmathA_p48_1.png](18mmathA_p48_1.png)"},
+    {"type_id":  2, "response_rate_percent":  6.5, "correct": false, "answer_type": "下の図の位置に，長方形ＡＢＣＤを点Ａを中心として反時計回りに９０°だけ回転移動した図形をかいているもの。![18mmathA_p48_2.png](18mmathA_p48_2.png)"},
+    {"type_id":  3, "response_rate_percent":  3.1, "correct": false, "answer_type": "長方形ＡＢＣＤを，点Ｂ，Ｃ，Ｄのいずれかを中心として時計回りに９０°だけ回転移動した図形をかいているもの。"},
+    {"type_id":  4, "response_rate_percent":  2.3, "correct": false, "answer_type": "下の図の位置に，長方形ＡＢＣＤを点Ａを中心として点対称移動した図形をかいているもの。![18mmathA_p49_2.png](18mmathA_p49_2.png)"},
+    {"type_id":  5, "response_rate_percent":  1.3, "correct": false, "answer_type": "長方形ＡＢＣＤを，直線ＡＢまたは直線ＡＤを軸として対称移動した図形をかいているもの。"},
+    {"type_id":  6, "response_rate_percent": 11.3, "correct": false, "answer_type": "上記１～５以外で，長方形ＡＢＣＤと合同な四角形をかいているもの。"},
+    {"type_id":  7, "response_rate_percent":  1.0, "correct": false, "answer_type": "長方形ＡＢＣＤと合同でない四角形をかいているもの。"},
+    {"type_id": 99, "response_rate_percent":  3.4, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  4.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "5(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 74.8, "correct": true, "answer_type": "ＢＦ，ＦＥ，ＥＡ，ＡＢのいずれか（記号の順序は不問。以下同様。）"},
+    {"type_id":  2, "response_rate_percent":  2.3, "correct": false, "answer_type": "面ＣＧＨＤと垂直な辺（ＣＢ，ＧＦ，ＨＥ，ＤＡ）のいずれか"},
+    {"type_id":  3, "response_rate_percent":  0.8, "correct": false, "answer_type": "面ＣＧＨＤに含まれる辺（ＣＧ，ＧＨ，ＨＤ，ＤＣ）のいずれか"},
+    {"type_id":  4, "response_rate_percent": 18.2, "correct": false, "answer_type": "面ＣＧＨＤと平行な面（ＢＦＥＡ）"},
+    {"type_id":  5, "response_rate_percent":  0.5, "correct": false, "answer_type": "面ＣＧＨＤと垂直な面（ＣＢＦＧ，ＧＨＥＦ，ＨＤＡＥ，ＤＡＢＣ）のいずれか"},
+    {"type_id": 99, "response_rate_percent":  1.8, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "5(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 82.8, "correct": true, "answer_type": "球"},
+    {"type_id":  2, "response_rate_percent":  3.9, "correct": false, "answer_type": "円柱"},
+    {"type_id":  3, "response_rate_percent":  1.2, "correct": false, "answer_type": "円錐"},
+    {"type_id":  4, "response_rate_percent":  7.0, "correct": false, "answer_type": "円"},
+    {"type_id": 99, "response_rate_percent":  2.3, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  2.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "5(3)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  0.5, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 14.6, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 84.0, "correct": true, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent":  0.6, "correct": false, "answer_type": "エ"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "5(4)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  5.4, "correct": false, "answer_type": "ア （$\\frac{1}{4}$倍）"},
+    {"type_id":  2, "response_rate_percent": 58.5, "correct": true, "answer_type": "イ （$\\frac{1}{3}$倍）"},
+    {"type_id":  3, "response_rate_percent": 18.2, "correct": false, "answer_type": "ウ （$\\frac{1}{2}$倍）"},
+    {"type_id":  4, "response_rate_percent": 12.1, "correct": false, "answer_type": "エ （$\\frac{2}{3}$倍）"},
+    {"type_id":  5, "response_rate_percent":  5.3, "correct": false, "answer_type": "オ （$\\frac{3}{4}$倍）"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "6(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 72.2, "correct": true, "answer_type": "ア （$\\angle b + \\angle c$）"},
+    {"type_id":  2, "response_rate_percent":  1.3, "correct": false, "answer_type": "イ （$\\angle b - \\angle c$）"},
+    {"type_id":  3, "response_rate_percent":  2.7, "correct": false, "answer_type": "ウ （$180^\\circ - \\angle b$）"},
+    {"type_id":  4, "response_rate_percent": 20.8, "correct": false, "answer_type": "エ （$180^\\circ - (\\angle b + \\angle c)$）"},
+    {"type_id":  5, "response_rate_percent":  2.7, "correct": false, "answer_type": "オ （$180^\\circ - (\\angle b - \\angle c)$）"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "6(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  6.3, "correct": false, "answer_type": "ア （図１より図２の方が小さくなる。）"},
+    {"type_id":  2, "response_rate_percent": 76.3, "correct":  true, "answer_type": "イ （図１と図２で変わらない。）"},
+    {"type_id":  3, "response_rate_percent": 10.8, "correct": false, "answer_type": "ウ （図１より図２の方が大きくなる。）"},
+    {"type_id":  4, "response_rate_percent":  6.2, "correct": false, "answer_type": "エ （問題の条件だけでは決まらない。）"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "7(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  8.7, "correct": false, "answer_type": "ア （ＡＢ＝ＤＥ，ＡＣ＝ＤＦ）"},
+    {"type_id":  2, "response_rate_percent":  7.1, "correct": false, "answer_type": "イ （ＢＣ＝ＥＦ，ＡＣ＝ＤＦ）"},
+    {"type_id":  3, "response_rate_percent": 72.4, "correct": true, "answer_type": "ウ （ＡＢ＝ＤＥ，∠Ａ＝∠Ｄ）"},
+    {"type_id":  4, "response_rate_percent": 11.2, "correct": false, "answer_type": "エ （∠Ａ＝∠Ｄ，∠Ｃ＝∠Ｆ）"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "7(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 78.6, "correct": true, "answer_type": "ア （∠Ａ＝∠Ｄ，∠Ｃ＝∠Ｆ）"},
+    {"type_id":  2, "response_rate_percent":  6.3, "correct": false, "answer_type": "イ （４つの辺はすべて等しい。）"},
+    {"type_id":  3, "response_rate_percent":  8.5, "correct": false, "answer_type": "ウ （４つの角はすべて等しい。）"},
+    {"type_id":  4, "response_rate_percent":  6.1, "correct": false, "answer_type": "エ （４つの辺はすべて等しく，４つの角はすべて等しい。）"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "8",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 39.0, "correct": false, "answer_type": "ア （①も②も証明できている。）"},
+    {"type_id":  2, "response_rate_percent": 46.1, "correct": true, "answer_type": "イ （①は証明できているが，②は証明できていない。）"},
+    {"type_id":  3, "response_rate_percent": 11.6, "correct": false, "answer_type": "ウ （①は証明できていないが，②は証明できている。）"},
+    {"type_id":  4, "response_rate_percent":  2.7, "correct": false, "answer_type": "エ （①も②も証明できていない。）"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "9(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  7.1, "correct": false, "answer_type": "ア （ x の値とy の値の和は，いつも５である。）"},
+    {"type_id":  2, "response_rate_percent":  9.2, "correct": false, "answer_type": "イ （ y の値からx の値をひいた差は，いつも５である。）"},
+    {"type_id":  3, "response_rate_percent": 16.1, "correct": false, "answer_type": "ウ （ x の値とy の値の積は，いつも５である。）"},
+    {"type_id":  4, "response_rate_percent": 66.4, "correct": true, "answer_type": "エ （x の値が０でないとき，y の値をx の値でわった商は，いつも５である。）"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 1.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "9(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "$6 \\leq y \\leq 3$ （解答類型９９）",
+    "$6 \\leq y \\leq 12$ （解答類型９９）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 55.9, "correct": true, "answer_type": "$1 \\leq y \\leq 2$"},
+    {"type_id":  2, "response_rate_percent": 0.2, "correct": false, "answer_type": "$2 \\leq y \\leq 1$"},
+    {"type_id":  3, "response_rate_percent": 2.0, "correct": false, "answer_type": "$3 \\leq y \\leq 6$"},
+    {"type_id":  4, "response_rate_percent": 3.4, "correct": false, "answer_type": "$9 \\leq y \\leq 18$"},
+    {"type_id":  5, "response_rate_percent": 2.9, "correct": false, "answer_type": "$1 \\leq  y \\leq \\text{□}$（□は２以外の数，または無解答）"},
+    {"type_id":  6, "response_rate_percent": 4.2, "correct": false, "answer_type": "$\\text{□} \\leq  y \\leq 2 \\text{□}$（□は1以外の数，または無解答）"},
+    {"type_id": 99, "response_rate_percent": 18.7, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 12.6, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "9(3)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  9.4, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent": 11.6, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent": 53.3, "correct": true, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent": 24.2, "correct": false, "answer_type": "エ"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.3, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "10",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "![18mmathA_p75_2.png](18mmathA_p75_2.png)（解答類型７）",
+    "![18mmathA_p75_3.png](18mmathA_p75_3.png)（解答類型７）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 70.6, "correct": true, "answer_type": "下の図のように，（－２，３）の位置に印をつけているもの。![18mmathA_p75_1.png](18mmathA_p75_1.png)"},
+    {"type_id":  2, "response_rate_percent":  4.6, "correct": false, "answer_type": "（３，－２） の位置に印をつけているもの。"},
+    {"type_id":  3, "response_rate_percent":  1.0, "correct": false, "answer_type": "（２，３） の位置に印をつけているもの。"},
+    {"type_id":  4, "response_rate_percent":  1.1, "correct": false, "answer_type": "（－２，－３）の位置に印をつけているもの。"},
+    {"type_id":  5, "response_rate_percent":  0.3, "correct": false, "answer_type": "（２，－３） の位置に印をつけているもの。"},
+    {"type_id":  6, "response_rate_percent":  1.0, "correct": false, "answer_type": "直線をかいているもの。"},
+    {"type_id":  7, "response_rate_percent":  5.5, "correct": false, "answer_type": "下の図のように，x 軸，y 軸にそれぞれ１つずつ印をつけているもの。"},
+    {"type_id": 99, "response_rate_percent": 13.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  2.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "11(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 46.3, "correct": true, "answer_type": "6"},
+    {"type_id":  2, "response_rate_percent":  5.7, "correct": false, "answer_type": "2"},
+    {"type_id":  3, "response_rate_percent":  2.4, "correct": false, "answer_type": "3"},
+    {"type_id":  4, "response_rate_percent":  0.5, "correct": false, "answer_type": "9"},
+    {"type_id":  5, "response_rate_percent":  5.0, "correct": false, "answer_type": "15"},
+    {"type_id":  6, "response_rate_percent":  1.2, "correct": false, "answer_type": "7"},
+    {"type_id":  7, "response_rate_percent":  3.5, "correct": false, "answer_type": "9から15まで"},
+    {"type_id": 99, "response_rate_percent": 21.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 14.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "11(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 25.5, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent":  3.8, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent":  7.1, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent":  5.6, "correct": false, "answer_type": "エ"},
+    {"type_id":  5, "response_rate_percent": 57.0, "correct": true, "answer_type": "オ"},
+    {"type_id": 99, "response_rate_percent":  0.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.9, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "12",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 13.4, "correct": false, "answer_type": "ア （$x$は$y$に比例する）"},
+    {"type_id":  2, "response_rate_percent": 23.7, "correct": false, "answer_type": "イ （$x$は$y$に反比例する）"},
+    {"type_id":  3, "response_rate_percent": 36.3, "correct": true, "answer_type": "ウ （$x$は$y$の一次関数である）"},
+    {"type_id":  4, "response_rate_percent": 25.5, "correct": false, "answer_type": "エ （$x$と$y$の関係は比例、反比例、一次関数のいずれでもない）"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.0, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "13",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  5.6, "correct": false, "answer_type": "ア （点Ａである。）"},
+    {"type_id":  2, "response_rate_percent": 63.4, "correct": true, "answer_type": "イ （点Ｂである。）"},
+    {"type_id":  3, "response_rate_percent":  8.2, "correct": false, "answer_type": "ウ （点Ｃである。）"},
+    {"type_id":  4, "response_rate_percent":  7.0, "correct": false, "answer_type": "エ （点Ｄである。）"},
+    {"type_id":  5, "response_rate_percent": 13.0, "correct": false, "answer_type": "オ （点Ａ，Ｂ，Ｃ，Ｄのいずれでもない。）"},
+    {"type_id": 99, "response_rate_percent":  0.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "14(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  7.1, "correct": false, "answer_type": "ア"},
+    {"type_id":  2, "response_rate_percent":  7.1, "correct": false, "answer_type": "イ"},
+    {"type_id":  3, "response_rate_percent":  9.1, "correct": false, "answer_type": "ウ"},
+    {"type_id":  4, "response_rate_percent":  6.5, "correct": false, "answer_type": "エ"},
+    {"type_id":  5, "response_rate_percent": 68.8, "correct": true, "answer_type": "オ"},
+    {"type_id": 99, "response_rate_percent":  0.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "14(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 74.3, "correct": true, "answer_type": "47"},
+    {"type_id":  2, "response_rate_percent":  3.0, "correct": false, "answer_type": "44"},
+    {"type_id":  3, "response_rate_percent":  7.5, "correct": false, "answer_type": "46"},
+    {"type_id":  4, "response_rate_percent":  4.7, "correct": false, "answer_type": "45"},
+    {"type_id":  5, "response_rate_percent":  1.3, "correct": false, "answer_type": "50"},
+    {"type_id": 99, "response_rate_percent":  4.7, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  4.5, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "15(1)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 20.1, "correct": false, "answer_type": "ア （相対度数は1に近づく。）"},
+    {"type_id":  2, "response_rate_percent": 40.2, "correct": true, "answer_type": "イ （相対度数は0.5に近づく。）"},
+    {"type_id":  3, "response_rate_percent": 15.8, "correct": false, "answer_type": "ウ （相対度数は0.5で一定である。）"},
+    {"type_id":  4, "response_rate_percent": 22.2, "correct": false, "answer_type": "エ （相対度数は一定の値には近づかない。）"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  1.7, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Mathematics A",
+  "year": "2018",
+  "question_number": "15(2)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 71.8, "correct": true, "answer_type": "$\\frac{5}{36}$ （数学的に同値と判断できるものを含む。以下同様。）"},
+    {"type_id":  2, "response_rate_percent":  0.9, "correct": false, "answer_type": "$\\frac{1}{12}$"},
+    {"type_id":  3, "response_rate_percent":  2.5, "correct": false, "answer_type": "$\\frac{2}{9}$"},
+    {"type_id":  4, "response_rate_percent":  0.3, "correct": false, "answer_type": "$\\frac{1}{5}$"},
+    {"type_id":  5, "response_rate_percent":  1.1, "correct": false, "answer_type": "5"},
+    {"type_id":  6, "response_rate_percent":  1.7, "correct": false, "answer_type": "上記５以外で，整数の値を解答しているもの。"},
+    {"type_id": 99, "response_rate_percent": 12.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  9.5, "correct": false, "answer_type": "無回答"}
+  ]
+}
+]

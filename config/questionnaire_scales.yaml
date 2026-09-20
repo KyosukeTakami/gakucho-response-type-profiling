@@ -1,0 +1,128 @@
+# Student-questionnaire scales (spec §6.7) — PROVISIONAL researcher draft.
+#
+# Item wordings were taken from data/students/☆..._生徒_変数情報.xlsx (the
+# official variable dictionary); the questionnaire text itself is public.
+# Cross-year constructs use the closest-worded item per year; single-item
+# "scales" are kept as single items rather than forced into composites.
+# STATUS: drafted by the analysis pipeline author; needs researcher sign-off
+# (pending researcher confirmation). Analyses label these as provisional.
+#
+# Coding conventions (from the 変数値 sheets):
+#   likert4:   1=当てはまる .. 4=当てはまらない ; missing: 0(無回答), 9/99(その他)
+#              -> scored as (5 - v) so HIGHER = MORE POSITIVE.
+#   time6:     1=3時間以上 .. 6=全くしない ; missing 0, 9/99
+#              -> scored as (7 - v) so HIGHER = MORE TIME.
+#   effort3:   1=全ての書く問題で最後まで解答を書こうと努力した,
+#              2=解答しなかった/途中で諦めたものがあった, 3=全く解答しなかった
+#              -> scored as (4 - v) so HIGHER = MORE PERSISTENCE. (H27/H30
+#              variants are likert4-worded 努力しましたか items -> likert4.)
+#   timeok4:   1=時間が余った .. 4=全く足りなかった -> scored as (5 - v) so
+#              HIGHER = MORE TIME SUFFICIENCY.
+
+codings:
+  likert4: {valid: [1, 2, 3, 4], transform: "5-v"}
+  time6:   {valid: [1, 2, 3, 4, 5, 6], transform: "7-v"}
+  effort3: {valid: [1, 2, 3], transform: "4-v"}
+  timeok4: {valid: [1, 2, 3, 4], transform: "5-v"}
+
+minimum_valid_items: 1   # single-item constructs allowed; composites need >=2
+
+scales:
+  # ---- general (subject-independent) ------------------------------------ #
+  self_efficacy:            # 自分には，よいところがあると思いますか
+    coding: likert4
+    items: {H27: [生徒質問紙回答_006], H30: [生徒質問紙回答_001],
+            R4: [生徒質問紙回答_007], R7: [生徒質問回答_005]}
+  goal_orientation:         # 将来の夢や目標を持っていますか
+    coding: likert4
+    items: {H27: [生徒質問紙回答_009], H30: [生徒質問紙回答_003],
+            R4: [生徒質問紙回答_009], R7: [生徒質問回答_007]}
+  planned_study:            # 家で，自分で計画を立てて勉強をしていますか
+    coding: likert4         # R7 nearest item: 自分で学び方を考え工夫できているか
+    items: {H27: [生徒質問紙回答_020], H30: [生徒質問紙回答_010],
+            R4: [生徒質問紙回答_020], R7: [生徒質問回答_016]}
+    note: "R7 item wording differs (self-regulated learning); flagged."
+  study_time_weekday:       # 平日1日あたりの学習時間
+    coding: time6
+    items: {H27: [生徒質問紙回答_013], H30: [生徒質問紙回答_014],
+            R4: [生徒質問紙回答_021], R7: [生徒質問回答_017]}
+  reading_time:             # 平日1日あたりの読書時間
+    coding: time6
+    items: {H27: [生徒質問紙回答_016], H30: [生徒質問紙回答_015],
+            R4: [生徒質問紙回答_023], R7: [生徒質問回答_021]}
+  school_enjoyment:         # 学校に行くのは楽しいと思いますか (H30: not asked)
+    coding: likert4
+    items: {H27: [生徒質問紙回答_024], R4: [生徒質問紙回答_016],
+            R7: [生徒質問回答_012]}
+
+  # ---- subject attitudes (like / value / understand) --------------------- #
+  math_like:
+    coding: likert4
+    items: {H27: [生徒質問紙回答_058], H30: [生徒質問紙回答_027],
+            R4: [生徒質問紙回答_053], R7: [生徒質問回答_062]}
+  math_value:
+    coding: likert4
+    items: {H27: [生徒質問紙回答_059], H30: [生徒質問紙回答_028],
+            R4: [生徒質問紙回答_054], R7: []}
+  math_understand:          # 数学の授業の内容はよく分かりますか
+    coding: likert4
+    items: {H27: [生徒質問紙回答_060], H30: [生徒質問紙回答_029],
+            R4: [生徒質問紙回答_055], R7: [生徒質問回答_063]}
+  math_persist:             # 解き方が分からないときは諦めずいろいろな方法を考える
+    coding: likert4
+    items: {H27: [生徒質問紙回答_062], H30: [生徒質問紙回答_031],
+            R4: [生徒質問紙回答_058], R7: [生徒質問回答_066]}
+  lang_like:
+    coding: likert4
+    items: {H27: [生徒質問紙回答_048], R4: [生徒質問紙回答_049],
+            R7: [生徒質問回答_054]}
+  lang_understand:
+    coding: likert4
+    items: {H27: [生徒質問紙回答_050], R4: [生徒質問紙回答_051],
+            R7: [生徒質問回答_055]}
+  sci_like:
+    coding: likert4
+    items: {H27: [生徒質問紙回答_069], H30: [生徒質問紙回答_038],
+            R4: [生徒質問紙回答_061]}
+  sci_understand:
+    coding: likert4
+    items: {H27: [生徒質問紙回答_071], H30: [生徒質問紙回答_040],
+            R4: [生徒質問紙回答_063]}
+
+  # ---- test-taking behaviour (self-report; external validation of omission) #
+  effort_descriptive_lang:  # 記述式問題で最後まで解答を書こうとしたか
+    coding: likert4
+    items: {H27: [生徒質問紙回答_057]}
+    variants:
+      R4: {items: [国語・生徒質問紙回答_001], coding: effort3}
+      R7: {items: [国語・生徒質問回答_001], coding: effort3}
+  effort_descriptive_math:
+    coding: likert4
+    items: {H27: [生徒質問紙回答_068], H30: [生徒質問紙回答_037]}
+    variants:
+      R4: {items: [数学・生徒質問紙回答_001], coding: effort3}
+      R7: {items: [数学・生徒質問回答_001], coding: effort3}
+  effort_descriptive_sci:
+    coding: likert4
+    items: {H27: [生徒質問紙回答_082], H30: [生徒質問紙回答_051]}
+    variants:
+      R4: {items: [理科・生徒質問紙回答_001], coding: effort3}
+  time_sufficiency_lang:    # 解答時間は十分でしたか (split years: A/B averaged)
+    coding: timeok4
+    items: {H27: [生徒質問紙回答_083, 生徒質問紙回答_084],
+            H30: [生徒質問紙回答_055, 生徒質問紙回答_056]}
+    variants:
+      R4: {items: [国語・生徒質問紙回答_002], coding: timeok4}
+      R7: {items: [国語・生徒質問回答_002], coding: timeok4}
+  time_sufficiency_math:
+    coding: timeok4
+    items: {H27: [生徒質問紙回答_085, 生徒質問紙回答_086],
+            H30: [生徒質問紙回答_057, 生徒質問紙回答_058]}
+    variants:
+      R4: {items: [数学・生徒質問紙回答_002], coding: timeok4}
+      R7: {items: [数学・生徒質問回答_002], coding: timeok4}
+  time_sufficiency_sci:
+    coding: timeok4
+    items: {H27: [生徒質問紙回答_087], H30: [生徒質問紙回答_059]}
+    variants:
+      R4: {items: [理科・生徒質問紙回答_002], coding: timeok4}

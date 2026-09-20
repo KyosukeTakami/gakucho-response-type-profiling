@@ -1,0 +1,2 @@
+year,subject,k,type_lca_logloss,binary_lca_logloss,type_lca_auc,binary_lca_auc,n,entropy_r2,seed_ari,bootstrap_ari
+R4,MATH,6,0.486,0.491,0.8411,0.8373,249774,0.799,0.804,0.837

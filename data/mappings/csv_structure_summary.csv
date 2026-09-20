@@ -1,0 +1,5 @@
+year,western_year,n_columns,expected_columns,columns_match_expected,booklet_structure
+H27,2015,615,615,True,split
+H30,2018,577,577,True,split
+R4,2022,427,427,True,merged
+R7,2025,380,380,True,merged

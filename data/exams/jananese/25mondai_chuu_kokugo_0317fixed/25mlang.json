@@ -1,0 +1,657 @@
+[
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "1(一)",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "1",
+        "response_rate_percent": 35.7,
+        "correct": true
+      },
+      {
+        "type_id": 2,
+        "answer_type": "2",
+        "response_rate_percent": 31.6,
+        "correct": false
+      },
+      {
+        "type_id": 3,
+        "answer_type": "3",
+        "response_rate_percent": 32.5,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 0.0,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 0.2,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "1(二)",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "1",
+        "response_rate_percent": 3.6,
+        "correct": false
+      },
+      {
+        "type_id": 2,
+        "answer_type": "2",
+        "response_rate_percent": 1.9,
+        "correct": false
+      },
+      {
+        "type_id": 3,
+        "answer_type": "3",
+        "response_rate_percent": 11.7,
+        "correct": false
+      },
+      {
+        "type_id": 4,
+        "answer_type": "4",
+        "response_rate_percent": 82.7,
+        "correct": true
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 0.0,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 0.2,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "1(三)",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "1",
+        "response_rate_percent": 6.1,
+        "correct": false
+      },
+      {
+        "type_id": 2,
+        "answer_type": "2",
+        "response_rate_percent": 14.3,
+        "correct": false
+      },
+      {
+        "type_id": 3,
+        "answer_type": "3",
+        "response_rate_percent": 63.6,
+        "correct": true
+      },
+      {
+        "type_id": 4,
+        "answer_type": "4",
+        "response_rate_percent": 15.4,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 0.0,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 0.5,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "1(四)",
+    "correct_condition": "次の条件を満たして解答している。\n①　【工夫】のいずれか一方と、【感想の一部】のいずれか一つを選んで、選んだ記号を塗り潰している。\n②　選んだ【工夫】に結び付く【感想の一部】を選んでいる。\n③　選んだ【工夫】の内容と【感想の一部】の内容を適切に取り上げて書いている。\n④　接続する語句や指示する語句を用いて、選んだ【工夫】と【感想の一部】とを適切に関係付けて書いている。",
+    "correct_examples": [
+      "A、ア\n昨年の来場者から、どうやって作品をつくったのか知りたくなったという感想をもらいました。そこで、今年は中学生が作品について説明します。気になる作品があったら、ぜひ中学生に質問してください。（解答類型1）",
+      "A、イ\n昨年、「思いのこもった作品が多いように感じました。」という感想をもらったので、今年は、作品にどんな思いをこめたのか、中学生が説明することにしました。心にひびく作品があったら、声をかけてくださいね。（解答類型1）",
+      "B、ア\n今年は、ペン立てづくりの体験コーナーを設けています。昨年の来場者から、美術の授業が楽しみだという感想があったので、美術の時間に学習することを体験できる企画を考えました。興味がある人は、ぜひ参加してください。（解答類型1）",
+      "B、ウ\n今年は、ペン立てづくりの体験コーナーを設けています。これは、昨年の参加者から、つくってみたいという感想をもらったからです。みなさんの参加をお待ちしています。（解答類型1）"
+    ],
+    "incorrect_examples": [
+      "A、イ\n今年の美術展では、中学生が作品について説明します。昨年参加した小学生の感想に、いろいろな作品が展示されていて楽しかったという声がありました。（解答類型2）",
+      "B、ウ\n昨年は、おみやげのペン立てを私もつくってみたいという感想をもらいました。しかし、今年は、自分でペン立てをつくる体験コーナーがあります。（解答類型2）",
+      "A、ア\n今回の美術展では、みなさんの質問に応じて作品の説明をすることにしました。中学生にたくさん質問してください。（解答類型99）",
+      "B、ウ\n昨年おみやげにしていたペン立てについての感想がありました。今年は自分でペン立てをつくって、おみやげとして持ち帰ることができるようにしました。ぜひ体験してみてください。（解答類型99）"
+    ],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "条件①、②、③、④を満たしている",
+        "response_rate_percent": 31.2,
+        "correct": true
+      },
+      {
+        "type_id": 2,
+        "answer_type": "条件①、②、③を満たし、条件④を満たさない",
+        "response_rate_percent": 8.2,
+        "correct": false
+      },
+      {
+        "type_id": 3,
+        "answer_type": "条件①、②、④を満たし、条件③を満たさない",
+        "response_rate_percent": 0.2,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 58.7,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 1.6,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "2(一)",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "1",
+        "response_rate_percent": 38.2,
+        "correct": false
+      },
+      {
+        "type_id": 2,
+        "answer_type": "2",
+        "response_rate_percent": 38.3,
+        "correct": true
+      },
+      {
+        "type_id": 3,
+        "answer_type": "3",
+        "response_rate_percent": 18.0,
+        "correct": false
+      },
+      {
+        "type_id": 4,
+        "answer_type": "4",
+        "response_rate_percent": 5.2,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 0.0,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 0.3,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "2(二)",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "1",
+        "response_rate_percent": 4.8,
+        "correct": false
+      },
+      {
+        "type_id": 2,
+        "answer_type": "2",
+        "response_rate_percent": 10.1,
+        "correct": false
+      },
+      {
+        "type_id": 3,
+        "answer_type": "3",
+        "response_rate_percent": 6.7,
+        "correct": false
+      },
+      {
+        "type_id": 4,
+        "answer_type": "4",
+        "response_rate_percent": 78.1,
+        "correct": true
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 0.0,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 0.3,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "2(三)",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "1",
+        "response_rate_percent": 73.7,
+        "correct": true
+      },
+      {
+        "type_id": 2,
+        "answer_type": "2",
+        "response_rate_percent": 6.4,
+        "correct": false
+      },
+      {
+        "type_id": 3,
+        "answer_type": "3",
+        "response_rate_percent": 8.5,
+        "correct": false
+      },
+      {
+        "type_id": 4,
+        "answer_type": "4",
+        "response_rate_percent": 10.7,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 0.0,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 0.6,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "2(四)",
+    "correct_condition": "次の条件を満たして解答している。\n①　〔工夫の仕方〕のA、B、Cのいずれか一つを選んで、その記号を塗り潰している。\n②　選んだ〔工夫の仕方〕について、どのように工夫するかを具体的に書いている。\n③　工夫することで、どのように分かりやすくなるかを書いている。\n④　③について、<span style="border:  dashed;">　　</span>の内容を適切に取り上げて書いている。",
+    "correct_examples": [
+      "A\nスライドの下の余白に、「花を育てる楽しみを地域へ」と書き加える。そうすることで、花を育てる楽しみが地域にも広がることが強調されて伝わりやすくなる。（解答類型1）",
+      "B\n地域の人たちと中学生が、笑顔でマリーゴールドの手入れをしているイラストに変更すると、「学校と地域が、マリーゴールドでつながった」ときの様子が、視覚的にもよく伝わると思います。（解答類型1）",
+      "C\n中学生が地域の方に種を手渡しているイラストに修正して、その下に、「花を育てる楽しみを地域へ」と書き加えると、残った種を活用した活動で花を育てる楽しみを広げようとしていることが、より分かりやすくなると思うよ。（解答類型1）"
+    ],
+    "incorrect_examples": [
+      "A\n「マリーゴールドをみんなで育てよう」などを入れた方がいいと思います。これで何をするプロジェクトなのかがすぐに分かるようになると思います。（解答類型2）",
+      "B\nもう少しマリーゴールドのイラストを増やす。マリーゴールドのイラストを付け加えることで想像が付き、分かりやすくなる。（解答類型2）"
+    ],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "条件①、②、③、④を満たしている",
+        "response_rate_percent": 23.4,
+        "correct": true
+      },
+      {
+        "type_id": 2,
+        "answer_type": "条件①、②、③を満たし、条件④を満たさない",
+        "response_rate_percent": 22.0,
+        "correct": false
+      },
+      {
+        "type_id": 3,
+        "answer_type": "条件①、③、④を満たし、条件②を満たさない",
+        "response_rate_percent": 3.3,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 47.3,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 4.0,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "3(一)",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "1",
+        "response_rate_percent": 11.9,
+        "correct": false
+      },
+      {
+        "type_id": 2,
+        "answer_type": "2",
+        "response_rate_percent": 80.2,
+        "correct": true
+      },
+      {
+        "type_id": 3,
+        "answer_type": "3",
+        "response_rate_percent": 4.3,
+        "correct": false
+      },
+      {
+        "type_id": 4,
+        "answer_type": "4",
+        "response_rate_percent": 3.0,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 0.0,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 0.5,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "3(二)",
+    "correct_condition": "次の条件を満たして解答している。\n①　兄の欄に「気が長い」のように解答している。\n②　弟の欄に「気が短い」のように解答している。",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "条件①、②を満たしている",
+        "response_rate_percent": 90.0,
+        "correct": true
+      },
+      {
+        "type_id": 2,
+        "answer_type": "条件①を満たし、条件②を満たさない",
+        "response_rate_percent": 1.4,
+        "correct": false
+      },
+      {
+        "type_id": 3,
+        "answer_type": "条件②を満たし、条件①を満たさない",
+        "response_rate_percent": 1.4,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 3.3,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 3.9,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "3(三)",
+    "correct_condition": "",
+    "correct_examples": [],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "1",
+        "response_rate_percent": 3.7,
+        "correct": false
+      },
+      {
+        "type_id": 2,
+        "answer_type": "2",
+        "response_rate_percent": 8.6,
+        "correct": false
+      },
+      {
+        "type_id": 3,
+        "answer_type": "3",
+        "response_rate_percent": 61.3,
+        "correct": true
+      },
+      {
+        "type_id": 4,
+        "answer_type": "4",
+        "response_rate_percent": 25.6,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 0.0,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 0.8,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "3(四)",
+    "correct_condition": "次の条件を満たして解答している。\n①　どのような効果があるかを書いている。\n②　①のように考えた理由を、「<span style="border:  dashed;">　　</span>の部分のような『あとに続く話』が、『一　榎木の実』にはあるが、『二　釣の話』にはない」という展開を踏まえて書いている。\n③　②について、物語の内容を適切に取り上げて書いている。",
+    "correct_examples": [
+      "読者の意表を突く効果がある。なぜなら、「一　榎木の実」には、失敗した兄弟が、お爺さんのおかげで成功する場面が書かれているため、「二　釣の話」も同じような展開になると予想して読み進める読者が多いと思うからだ。（解答類型1）",
+      "気長な兄と気の短い弟は、「一　榎木の実」では、失敗したあとお爺さんのおかげで成功するが、「二　釣の話」で、また同じ原因で失敗する。このような展開によって、人の性格はなかなか変わらないということが強調されている。（解答類型1）",
+      "読者に物語の続きを想像させる効果がある。なぜなら、「一　榎木の実」では、お爺さんの教えによって、二人は好い実を拾うことができたが、「二　釣の話」では、魚は釣れず、お爺さんに失敗の原因を指摘されただけで話が終わっているので、その後、二人が目的を達成できたのかどうかが気になるからだ。（解答類型1）"
+    ],
+    "incorrect_examples": [
+      "次の物語を想像させる効果がある。なぜなら、「私がその丁度好い時を教えてあげます」と物語にあり、榎木の実が紅くなる時を想像させる効果があると思う。（解答類型3）",
+      "「釣の道具ばかりでお魚は釣れません」という言葉から、道具だけに頼ってはいけない、そして自分の判断力も必要ということを伝える効果があると考えました。（解答類型3）"
+    ],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "条件①、②、③を満たしている",
+        "response_rate_percent": 17.4,
+        "correct": true
+      },
+      {
+        "type_id": 2,
+        "answer_type": "条件①、②を満たし、条件③を満たさない",
+        "response_rate_percent": 0.1,
+        "correct": false
+      },
+      {
+        "type_id": 3,
+        "answer_type": "条件①、③を満たし、条件②を満たさない",
+        "response_rate_percent": 34.3,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 20.4,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 27.7,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "4(一)",
+    "correct_condition": "次の条件を満たして解答している。\n①　誤って書かれている漢字として、「問」を線で消している。\n②　正しい漢字として、「問」の右横に「門」と書いている。",
+    "correct_examples": [
+      "[25mlang_p64_1.png](25mlang_p64_1.png)（解答類型1）"
+    ],
+    "incorrect_examples": [],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "条件①、②を満たしている",
+        "response_rate_percent": 57.7,
+        "correct": true
+      },
+      {
+        "type_id": 2,
+        "answer_type": "条件①を満たし、条件②を満たさない",
+        "response_rate_percent": 4.0,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 5.2,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 33.1,
+        "correct": false
+      }
+    ]
+  },
+  {
+    "source": "National Assessment of Academic Ability",
+    "subject": "Middle School Language",
+    "year": "2025",
+    "question_number": "4(二)",
+    "correct_condition": "次の条件を満たして解答している。\n①　削除したり書き直したりしたい部分を一つ決めて、以下のような適切な修正をしている。\na　長い文を修正している。\nb　語句を修正している。\nc　語順を修正している。\n②　修正した方がよいと考えた理由を、誤りなく具体的に書いている。",
+    "correct_examples": [
+      "[25mlang_p66_1.png](25mlang_p66_1.png)（解答類型1）",
+      "[25mlang_p67_1.png](25mlang_p67_1.png)（解答類型2）",
+      "[25mlang_p67_2.png](25mlang_p67_2.png)（解答類型3）"
+    ],
+    "incorrect_examples": [
+      "[25mlang_p68_1.png](25mlang_p68_1.png)（解答類型4）",
+      "[25mlang_p69_1.png](25mlang_p69_1.png)（解答類型5）"
+    ],
+    "answers": [
+      {
+        "type_id": 1,
+        "answer_type": "条件①a、②を満たしている",
+        "response_rate_percent": 9.2,
+        "correct": true
+      },
+      {
+        "type_id": 2,
+        "answer_type": "条件①b、②を満たしている",
+        "response_rate_percent": 21.1,
+        "correct": true
+      },
+      {
+        "type_id": 3,
+        "answer_type": "条件①c、②を満たしている",
+        "response_rate_percent": 0.1,
+        "correct": true
+      },
+      {
+        "type_id": 4,
+        "answer_type": "条件①を満たし、条件②を満たさない",
+        "response_rate_percent": 12.1,
+        "correct": false
+      },
+      {
+        "type_id": 5,
+        "answer_type": "条件②を満たし、条件①を満たさない",
+        "response_rate_percent": 16.3,
+        "correct": false
+      },
+      {
+        "type_id": 99,
+        "answer_type": "上記以外の解答",
+        "response_rate_percent": 22.3,
+        "correct": false
+      },
+      {
+        "type_id": 0,
+        "answer_type": "無解答",
+        "response_rate_percent": 18.8,
+        "correct": false
+      }
+    ]
+  }
+]

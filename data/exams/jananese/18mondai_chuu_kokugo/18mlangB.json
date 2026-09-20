@@ -1,0 +1,175 @@
+[
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2018",
+  "question_number": "1(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 40.1, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 6.3, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 46.6, "correct": true, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 6.8, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2018",
+  "question_number": "1(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 65.1, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 10.3, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 14.0, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 10.4, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2018",
+  "question_number": "1(三)",
+  "correct_condition": "次の条件を満たして解答している。\n① 以下のa，bのうち，一つ以上の内容を適切に取り上げて書いている。\na 「してはならないこと」という意味を表す際に，現在は「無用」以外の表現を用いるようになっている。\nb 「無用」という言葉に「してはならないこと」という意味での使い方があること自体が，分かりにくくなっている。\n② 以下のa，bのうち，一つ以上の内容を適切に取り上げて書いている。\na 「天地無用」には，「逆にする」に当たる内容が省略されている。\nb 「逆にすること」が省略されていることに気付かないと，「天地無用」の「無用」の意味を，「してはならないこと」以外の意味で捉えてしまう。",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "「無用」は「してはならないこと」という意味だが，現在は，「禁止」という言葉を用いたり，丁寧に書かれたりするようになった。そのために，「してはならないこと」という意味での使い方があること自体，分かりにくくなっているから。（解答類型２）",
+    "「天地無用」の「無用」は「してはならないこと」という意味だが，最近はこの言葉を用いずに「禁止」という言葉を用いたり，もっと丁寧に「……しないでください」などと書かれたりすることが多いから。（解答類型２）",
+    "「天地無用」は「天地を逆にすること無用」の「逆にする」という部分が省略された言い方になっているので，その省略部分に気付かなければ，「無用」の意味は「役に立たないこと。いらないこと」や「用事が無いこと」に取られかねない。その結果，「天地はいらない＝上下は気にしなくていい」，「天地に用事はない＝天地は関係ない」と解釈されることになりやすいから。（解答類型３）",
+    "「天地無用」は，本来，誤解があってはならない注意喚起の言葉ですから，見過ごせない結果であるといえるかもしれません。（解答類型９９）",
+    "字面だけを見ても，そのことは分かりませんから，本来の意味で読み取るのは難しいでしょう。（解答類型９９）",
+    "「無用」の意味は「役に立たないこと。いらないこと」や「用事が無いこと」に取られかねない。その結果，「天地はいらない＝上下は気にしなくていい」，「天地に用事はない＝天地は関係ない」などと解釈されることになりやすいから。（解答類型９９）",
+    "「天地無用」という言葉を誤った意味で解釈してしまう人がいる理由は「無用」という言葉を「役に立たないこと。いらないこと」や「用事が無いこと」という意味に取ってしまっているからです。（解答類型９９）",
+    "「天地無用」という言葉は，いつも荷物を取り扱っている人や，意味を知っている人にはごく当たり前のものかもしれないが，初めて目にした場合には解釈が難しい表現だから。（解答類型９９）",
+    "無用の「無」という文字に目がいってしまい，天地無用を天と地が無い，つまり上と下は関係ないと捉えてしまう人が多いから。（解答類型９９）",
+    "「天地無用」は辞書によって書かれている意味が違うから。（解答類型９９）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 13.9, "correct": true, "answer_type": "条件①，②を満たして解答しているもの"},
+    {"type_id":  2, "response_rate_percent": 19.0, "correct": false, "answer_type": "条件①を満たし，条件②を満たさないで解答しているもの"},
+    {"type_id":  3, "response_rate_percent": 20.3, "correct": false, "answer_type": "条件②を満たし，条件①を満たさないで解答しているもの"},
+    {"type_id": 99, "response_rate_percent": 40.1, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 6.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2018",
+  "question_number": "2(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 3.0, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 87.1, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 5.9, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 3.8, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent": 0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 0.2, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2018",
+  "question_number": "2(二)",
+  "correct_condition": "次の条件を満たして解答している。\n① 【資料】の中の１，２に書かれていることや，【発表・質問の場面の一部】の山川さんの発表に関する適切な質問を書いている。\n② 南さんと大野さんの質問と重ならない質問を書いている。\n③ 実際に話すように書いている。",
+  "correct_examples": [
+    "接する相手に合わせて動くとは，具体的にはどのような動きをするのですか。",
+    "人型のロボットと動物型のロボットのできることの違いは何ですか。",
+    "ロボットがニュースや天気予報を伝える仕組みはどのようなものですか。",
+    "山川さんのおばあさんは，実際にロボットをもらったら喜ぶと思いますか。"
+  ],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 88.6, "correct": true, "answer_type": "条件①，②，③を満たして解答しているもの"},
+    {"type_id":  2, "response_rate_percent": 0.9, "correct": false, "answer_type": "条件①，②を満たし，条件③を満たさないで解答しているもの"},
+    {"type_id":  3, "response_rate_percent": 0.8, "correct": false, "answer_type": "条件①，③を満たし，条件②を満たさないで解答しているもの"},
+    {"type_id":  4, "response_rate_percent": 3.3, "correct": false, "answer_type": "条件②，③を満たし，条件①を満たさないで解答しているもの"},
+    {"type_id": 99, "response_rate_percent": 0.6, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 5.8, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2018",
+  "question_number": "2(三)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 55.1, "correct": true, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 21.6, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent": 10.5, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 12.4, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2018",
+  "question_number": "3(一)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent":  4.0, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent": 80.7, "correct": true, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  5.1, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent":  9.9, "correct": false, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2018",
+  "question_number": "3(二)",
+  "correct_condition": "",
+  "correct_examples": [],
+  "incorrect_examples": [],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 16.2, "correct": false, "answer_type": "１"},
+    {"type_id":  2, "response_rate_percent":  7.6, "correct": false, "answer_type": "２"},
+    {"type_id":  3, "response_rate_percent":  7.1, "correct": false, "answer_type": "３"},
+    {"type_id":  4, "response_rate_percent": 68.8, "correct": true, "answer_type": "４"},
+    {"type_id": 99, "response_rate_percent":  0.0, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent":  0.4, "correct": false, "answer_type": "無回答"}
+  ]
+},
+{
+  "source": "National Assessment of Academic Ability",
+  "subject": "Middle School Language B",
+  "year": "2018",
+  "question_number": "3(三)",
+  "correct_condition": "次の条件を満たして解答している。\n① 話の展開を適切に取り上げて書いている。\n② 七十字以上，百二十字以内で書いている。",
+  "correct_examples": [],
+  "incorrect_examples": [
+    "備中の国の郡司の子に，ひきのまきひとというものがいた。気になる夢をみたので夢うらないの女にみてもらうと，大臣になるすばらしい夢だと言われた。その後，ひきのまきひとはひたすら勉強し，ついには大臣にまで任命されたという話である。(113字)（解答類型４）",
+    "夢をうらなう女のところに，国司の長男殿がやってきて夢をみてもらいます。すばらしい夢であると言われた国司の長男殿は，ひきのまきひとの夢を横取りして，夢がかなえられるという話です。（89字）（解答類型４）",
+    "ひきのまきひとは，夢うらないの女のもとへ行き，国司の長男殿の夢を取った。その後，国司の長男殿は夢うらないの女のもとを去った。そして，ひきのまきひとは勉強して遣唐使になった（87字）（解答類型４）",
+    "私はこの話を読んで，夢を取るということは恐ろしいと思いました。もし，自分の夢が他人に取られていたら，夢をかなえることができなくなってしまいます。昔から伝えられている話なので，自分の夢を人に話すのはやめようと思います。(109字)（解答類型４）"
+  ],
+  "answers": [
+    {"type_id":  1, "response_rate_percent": 30.8, "correct": true, "answer_type": "条件①，②を満たしているもののうち，話の全体を取り上げて解答しているもの"},
+    {"type_id":  2, "response_rate_percent": 18.8, "correct": true, "answer_type": "条件①，②を満たしているもののうち，話の一部分を取り上げて解答しているもの"},
+    {"type_id":  3, "response_rate_percent": 0.8, "correct": false, "answer_type": "条件①を満たし，条件②を満たさないで解答しているもの"},
+    {"type_id":  4, "response_rate_percent": 34.7, "correct": false, "answer_type": "条件②を満たし，条件①を満たさないで解答しているもの"},
+    {"type_id": 99, "response_rate_percent": 2.8, "correct": false, "answer_type": "上記以外の解答"},
+    {"type_id":  0, "response_rate_percent": 12.1, "correct": false, "answer_type": "無回答"}
+  ]
+}
+]

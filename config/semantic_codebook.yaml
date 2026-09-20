@@ -1,0 +1,9189 @@
+H27_JHS_LANG_A_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_15:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_16:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_17:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_18:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_19:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_20:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_21:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_22:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_23:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_24:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_25:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_26:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_27:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_28:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_29:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_30:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_31:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_32:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_A_33:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_B_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_B_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_B_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_B_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_B_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_B_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_B_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_B_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_LANG_B_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_15:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_16:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_17:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_18:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_19:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_20:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_21:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_22:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_23:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_24:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_25:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_26:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_27:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_28:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_29:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_30:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_31:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_32:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_33:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_34:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_35:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_A_36:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_MATH_B_15:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_15:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_16:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_17:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_18:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_19:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_20:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_21:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_22:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_23:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_24:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H27_JHS_SCI_25:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_15:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_16:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_17:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_18:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_19:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_20:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_21:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_22:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_23:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_24:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_25:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_26:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_27:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_28:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_29:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_30:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_31:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_A_32:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_B_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_B_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_B_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_B_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_B_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_B_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_B_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_B_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_LANG_B_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_15:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_16:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_17:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_18:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_19:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_20:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_21:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_22:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_23:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_24:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_25:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_26:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_27:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_28:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_29:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_30:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_31:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_32:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_33:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_34:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_35:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_A_36:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_7
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  11:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  12:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_MATH_B_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  11:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_15:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_16:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_17:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_18:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_19:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_20:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_21:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_22:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_23:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_24:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_25:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_26:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_27:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+H30_JHS_SCI_28:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_LANG_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_7
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_8
+    - other_unclassified
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  11:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_7
+  11:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_8
+  12:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_7
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_8
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_9
+  11:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_10
+    - other_unclassified
+  12:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  13:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_11
+  14:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_12
+  15:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_13
+  16:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_14
+  17:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_15
+  18:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_16
+  19:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_17
+  20:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_18
+  21:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  22:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_19
+  23:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_20
+    - other_unclassified
+  24:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  11:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  12:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  13:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_7
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_MATH_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_15:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_16:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_17:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_18:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_19:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_20:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R4_JHS_SCI_21:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_LANG_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_01:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_02:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_03:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_04:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_05:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_06:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+    - other_unclassified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_07:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_08:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_7
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  11:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_09:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_10:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  11:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  12:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_11:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_12:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_5
+  11:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_6
+  12:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  13:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_13:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - distractor_specific
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_14:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  9:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+  10:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+R7_JHS_MATH_15:
+  0:
+    interpretive_labels: []
+    objective_labels:
+    - omission
+  1:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_1
+  2:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_2
+  3:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_3
+  4:
+    interpretive_labels: []
+    objective_labels:
+    - fully_correct
+    - strategy_4
+  5:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  6:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  7:
+    interpretive_labels: []
+    objective_labels:
+    - partial_mastery
+    - incomplete_condition_satisfaction
+  8:
+    interpretive_labels: []
+    objective_labels:
+    - incorrect_unspecified
+  99:
+    interpretive_labels: []
+    objective_labels:
+    - other_unclassified
+_status: DRAFT — objective layer auto-derived from the official answer keys; interpretive labels require
+  dual annotation before analysis use (spec §6.6).
