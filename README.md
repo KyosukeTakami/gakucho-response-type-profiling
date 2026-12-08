@@ -105,13 +105,32 @@ make release-audit    # entire repository tree
 config/                 dataset registry, privacy, code values, analysis settings, mapping overrides, codebooks
 src/lak_response_profiles/   io, taxonomy, item_mapping, linkage_validation, preprocessing, latent_class,
                         nominal_irt, matching, semantic_coding, multilevel, replication, privacy, visualization
-scripts/                numbered pipeline entry points (01–17) + release audit (18)
+scripts/                numbered pipeline entry points (01–17), release audit (18), camera-ready analyses (19)
 tests/                  synthetic-data-only tests
 data/exams/             official answer-key taxonomies (JSON)      data/mappings/   item-level linkage tables
 data/synthetic/         synthetic fixtures                          data/students/, data/schools/  (git-ignored)
 outputs/public/         disclosure-controlled tables + figures      outputs/restricted/, outputs/secure_reports/ (git-ignored)
 docs/                   data availability, ethics & privacy, release checklist
 ```
+
+## Camera-ready additions (LAK27 / JLA)
+
+In response to the LAK27 reviews, `scripts/19_camera_ready_analyses.py` adds
+three aggregate-only analyses (`make camera-ready`); their disclosure-controlled
+outputs are `outputs/public/tables/table16`–`table21`:
+
+| Table | Content |
+|---|---|
+| `table16_incremental_value.csv` | Within score × θ-quartile strata: R² for the persistence self-report from two simple indices (omission share, out-of-taxonomy share), seven semantic features, profile indicators, and their combinations; archetype coefficients with and without the indices |
+| `table17_matched_smd_index_bins.csv` | Archetype-vs-peers persistence SMDs under progressively finer stratification (score × θ, + omission-share bin, + out-of-taxonomy-share bin) |
+| `table18_replication_nulls.csv` | Cross-year Hungarian-matched cosine on raw and ability-residualized class vectors, non-matched reference, and a feature-permutation null that keeps the matching step |
+| `table19_archetype_correspondence.csv` | Whether the omission-heavy / off-taxonomy classes are matched to each other across rounds |
+| `table20_exemplar_classes_R4_MATH.csv` | Class-level response-type probabilities and semantic rates for the 2022 mathematics exemplar |
+| `table21_concentration_check.csv` | Per unit: maximum class-level standardized partial-credit and distractor rates (no class concentrates partial credit) |
+
+Archetype rule used throughout (scripts 14, 16, 19): omission-heavy = class with
+the largest model-implied omission share; off-taxonomy = class with the largest
+out-of-taxonomy share among the remaining classes.
 
 ## Licence
 

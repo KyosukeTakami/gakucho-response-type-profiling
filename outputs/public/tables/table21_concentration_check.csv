@@ -1,0 +1,12 @@
+year,subject,K,max_class_z_omission,max_class_z_other,max_class_z_partial_credit,max_class_z_distractor,partial_credit_max_class_is_archetype,distractor_max_class_is_omission_or_lowest_accuracy,p_corr_min,p_corr_max
+H27,LANG,3,1.77,1.66,0.4,1.78,True,True,0.38,0.86
+H27,MATH,6,2.86,1.64,0.27,0.75,False,False,0.2,0.84
+H27,SCI,4,1.67,1.22,0.06,0.92,False,False,0.25,0.81
+H30,LANG,3,2.18,0.75,0.22,1.71,True,True,0.38,0.84
+H30,MATH,6,3.07,1.5,0.24,1.17,False,False,0.19,0.86
+H30,SCI,5,2.83,1.44,0.27,1.24,False,True,0.28,0.85
+R4,LANG,4,2.57,1.06,0.81,1.67,True,True,0.24,0.82
+R4,MATH,6,2.84,1.64,0.19,0.89,False,False,0.13,0.82
+R4,SCI,4,2.15,0.91,0.52,0.81,True,False,0.27,0.73
+R7,LANG,4,1.89,0.73,0.23,1.28,False,True,0.24,0.69
+R7,MATH,5,2.15,1.5,0.35,0.82,False,False,0.1,0.85

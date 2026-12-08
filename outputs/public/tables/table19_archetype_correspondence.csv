@@ -1,0 +1,16 @@
+subject,year_a,year_b,omission_archetypes_matched,offtax_archetypes_matched
+LANG,H27,H30,True,True
+LANG,H27,R4,True,True
+LANG,H27,R7,True,True
+MATH,H27,H30,True,True
+MATH,H27,R4,True,False
+MATH,H27,R7,True,False
+SCI,H27,H30,True,True
+SCI,H27,R4,True,True
+LANG,H30,R4,True,True
+LANG,H30,R7,True,True
+MATH,H30,R4,True,False
+MATH,H30,R7,True,False
+SCI,H30,R4,True,True
+LANG,R4,R7,True,True
+MATH,R4,R7,True,True

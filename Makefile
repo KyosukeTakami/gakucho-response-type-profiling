@@ -22,6 +22,9 @@ report:           ## 13: build internal data-linkage report
 privacy-audit:    ## 12: audit outputs/public for disclosure violations
 	$(PY) scripts/12_privacy_audit.py
 
+camera-ready:     ## 19: camera-ready analyses (incremental value, replication nulls)
+	$(PY) scripts/19_camera_ready_analyses.py
+
 release-audit:    ## 18: audit the whole tree for restricted-data signatures
 	$(PY) scripts/18_audit_release.py
 

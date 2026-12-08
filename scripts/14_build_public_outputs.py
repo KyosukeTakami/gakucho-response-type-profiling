@@ -225,17 +225,34 @@ def fig0_taxonomy_example(item_id="R4_JHS_MATH_12"):
     plt.close(fig)
 
 
+SUBJECT_LABEL = {"LANG": "Japanese", "MATH": "mathematics", "SCI": "science"}
+
+
+def profile_label(k: int, arch: dict[str, int] | None,
+                  sep: str = " — ") -> str:
+    """'Profile k', with the archetype tag used across figures 1 and 2
+    (``sep="\n"`` gives a two-line tick label)."""
+    if arch and k == arch["omission_heavy"]:
+        return f"{profile_name(k)}{sep}omission-heavy"
+    if arch and k == arch["off_taxonomy"]:
+        return f"{profile_name(k)}{sep}off-taxonomy"
+    return profile_name(k)
+
+
 def fig1_profile_heatmap(year="R4", subject="MATH"):
     f = OUT_RESTRICTED / f"type_lca_profiles_{year}_{subject}.csv"
     if not f.exists():
         return
     prof = pd.read_csv(f)
     k = prof["class"].max() + 1
+    arch = archetype_classes(year, subject)
+    tag_color = {arch["omission_heavy"]: CAT[arch["omission_heavy"] % len(CAT)],
+                 arch["off_taxonomy"]: CAT[arch["off_taxonomy"] % len(CAT)]}
     panels = [("P(correct)", "is_correct", "Blues"),
               ("P(omitted)", "is_omitted", "Oranges"),
               ("P(out-of-taxonomy)", "is_other", "Purples")]
     items = sorted(prof["item_id"].unique())
-    fig, axes = plt.subplots(1, 3, figsize=(10.5, 0.16 * len(items) + 1.6),
+    fig, axes = plt.subplots(1, 3, figsize=(10.5, 0.16 * len(items) + 1.9),
                              sharey=True)
     for ax, (title, flag, cmap) in zip(axes, panels):
         mat = (prof[prof[flag] == True]            # noqa: E712
@@ -244,19 +261,44 @@ def fig1_profile_heatmap(year="R4", subject="MATH"):
         im = ax.imshow(mat.to_numpy(), aspect="auto", cmap=cmap, vmin=0,
                        vmax=1)
         ax.set_title(title, fontsize=9)
-        ax.set_xticks(range(k), [profile_name(i) for i in range(k)],
-                      rotation=45, ha="right", fontsize=7)
+        ax.set_xticks(range(k),
+                      [profile_label(i, arch, sep="\n") for i in range(k)],
+                      rotation=45, ha="right", fontsize=7, linespacing=1.1)
+        # Same tagging as fig. 2: archetype columns get the category colour
+        # on the tick label and a thin outline around the column.
+        for lab, i in zip(ax.get_xticklabels(), range(k)):
+            if i in tag_color:
+                lab.set_color(tag_color[i])
+                lab.set_fontweight("bold")
+                ax.add_patch(plt.Rectangle(
+                    (i - 0.5, -0.5), 1, len(items), fill=False,
+                    edgecolor=tag_color[i], linewidth=1.4, zorder=3))
         ax.grid(False)
         fig.colorbar(im, ax=ax, shrink=0.6, pad=0.02)
     axes[0].set_yticks(range(len(items)),
                        [i.split("_", 2)[-1] for i in items], fontsize=6)
     axes[0].set_ylabel("Item")
-    fig.suptitle(f"Model-implied response-type probabilities by profile "
-                 f"({year} {subject}, aggregate parameters)", fontsize=10)
+    fig.suptitle("Model-implied response-type probabilities by profile "
+                 f"({year_label(year)} {SUBJECT_LABEL.get(subject, subject)}, "
+                 "aggregate parameters)", fontsize=10)
     fig.tight_layout()
     fig.savefig(PUB_F / f"fig1_profile_heatmap_{year}_{subject}.png",
                 bbox_inches="tight")
     plt.close(fig)
+
+
+def archetype_classes(year: str, subject: str) -> dict[str, int]:
+    """Identify the two recurring archetypes among the fitted classes from
+    the aggregate class summary (same rule as the review analyses):
+    omission-heavy = class with the largest model-implied omission share,
+    off-taxonomy = class with the largest out-of-taxonomy share (excluding the
+    omission-heavy class if both maxima coincide)."""
+    cs = pd.read_csv(OUT_RESTRICTED /
+                     f"type_lca_class_summary_{year}_{subject}.csv")
+    k_omit = int(cs.loc[cs["p_omit"].idxmax(), "class"])
+    rest = cs[cs["class"] != k_omit]
+    k_other = int(rest.loc[rest["p_other"].idxmax(), "class"])
+    return {"omission_heavy": k_omit, "off_taxonomy": k_other}
 
 
 def fig2_profile_mix(year="R4", subject="MATH"):
@@ -264,25 +306,54 @@ def fig2_profile_mix(year="R4", subject="MATH"):
     if not f.exists():
         return
     mix = pd.read_csv(f).dropna(subset=["share_percent"])
+    cs = (pd.read_csv(OUT_RESTRICTED /
+                      f"type_lca_class_summary_{year}_{subject}.csv")
+          .set_index("class"))
+    arch = archetype_classes(year, subject)
+    k_omit, k_other = arch["omission_heavy"], arch["off_taxonomy"]
     bands = sorted(mix["score_band"].unique())
     ks = sorted(mix["type_class"].unique())
-    fig, ax = plt.subplots(figsize=(7, 3.4))
+    # Stack order (bottom -> top): remaining profiles from highest to lowest
+    # P(correct), then the two archetypes on top so they align across bands.
+    others = sorted([k for k in ks if k not in (k_omit, k_other)],
+                    key=lambda k: -cs.loc[k, "p_corr"])
+    order = others + [k_other, k_omit]
+    # Colours: the categorical palette indexed by profile number, as in the
+    # other per-profile figures (Profile 1 = CAT[0], ...).
+    style = {k: dict(color=CAT[k % len(CAT)], hatch=None) for k in ks}
+    fig, ax = plt.subplots(figsize=(7, 3.6))
     bottom = np.zeros(len(bands))
-    for ki, k in enumerate(ks):
+    handles = {}
+    for k in order:
         v = (mix[mix["type_class"] == k].set_index("score_band")
              ["share_percent"].reindex(bands).fillna(0).to_numpy())
-        ax.bar(range(len(bands)), v, bottom=bottom, width=0.86,
-               color=CAT[ki % len(CAT)], label=profile_name(k),
-               edgecolor="white", linewidth=1.2)
+        if k == k_omit:
+            label = (f"{profile_label(k, arch)} "
+                     f"(omits {cs.loc[k, 'p_omit']:.0%} of items)")
+        elif k == k_other:
+            label = (f"{profile_label(k, arch)} "
+                     f"({cs.loc[k, 'p_other']:.0%} out-of-taxonomy)")
+        else:
+            label = f"{profile_name(k)} (P(correct) {cs.loc[k, 'p_corr']:.2f})"
+        st = style[k]
+        h = ax.bar(range(len(bands)), v, bottom=bottom, width=0.86,
+                   color=st["color"], hatch=st["hatch"], label=label,
+                   edgecolor="white", linewidth=1.2)
+        handles[k] = h
         bottom += v
     ax.set_xticks(range(len(bands)), bands, rotation=45, ha="right",
                   fontsize=7)
+    ax.set_ylim(0, 100)
     ax.set_ylabel("Share of students (%)")
     ax.set_xlabel("Score band (share of max score)", labelpad=6)
-    # legend above the axes; the caption carries the description (no title)
-    ax.legend(frameon=False, fontsize=7.5, ncol=min(len(ks), 6),
-              loc="lower left", bbox_to_anchor=(0, 1.02, 1, 0.15),
-              mode="expand", borderaxespad=0)
+    # Legend above the axes, archetypes first; the caption carries the
+    # description (no title).
+    legend_order = [k_omit, k_other] + others
+    ax.legend([handles[k] for k in legend_order],
+              [handles[k].get_label() for k in legend_order],
+              frameon=False, fontsize=7.2, ncol=3, loc="lower left",
+              bbox_to_anchor=(0, 1.02, 1, 0.3), mode="expand",
+              borderaxespad=0)
     fig.tight_layout()
     fig.savefig(PUB_F / f"fig2_profile_mix_{year}_{subject}.png",
                 bbox_inches="tight")
