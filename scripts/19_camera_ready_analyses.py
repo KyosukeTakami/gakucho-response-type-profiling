@@ -25,6 +25,14 @@ C. Class-level response-type probabilities for the exemplar unit and the
    partial-credit / distractor concentration check across units (Reviewer 1,
    point 2; Reviewer 2 response probabilities).
 
+D. Persistence meta-analysis (table 15 and the forest figure) recomputed from
+   the released score x theta-quartile SMDs with the documented archetype
+   rule and a DerSimonian-Laird random-effects estimator, plus the
+   eight-unit sensitivity (units with a distinct off-taxonomy class).
+
+E. Synthetic teacher-facing report mock (main-text figure) generated from one
+   internally consistent set of synthetic item outcomes.
+
 Aggregate outputs only (class-level rows with n in the thousands; strata
 with >= 20 students per side).
 """
@@ -385,7 +393,181 @@ def class_tables() -> tuple[pd.DataFrame, pd.DataFrame]:
     return ex, pd.DataFrame(rows)
 
 
+# --------------------------------------------------------------------------- #
+# D. persistence meta-analysis (DerSimonian-Laird)
+# --------------------------------------------------------------------------- #
+PUB_T = io.REPO_ROOT / "outputs" / "public" / "tables"
+PUB_F = io.REPO_ROOT / "outputs" / "public" / "figures"
+YEAR = {"H27": "2015", "H30": "2018", "R4": "2022", "R7": "2025"}
+SUBJ = {"LANG": "Language", "MATH": "Mathematics", "SCI": "Science"}
+
+
+def dl_pool(x: np.ndarray, se: np.ndarray) -> dict:
+    w = 1 / se ** 2
+    mu = (w * x).sum() / w.sum()
+    q = (w * (x - mu) ** 2).sum()
+    k = len(x)
+    c = w.sum() - (w ** 2).sum() / w.sum()
+    tau2 = max(0.0, (q - (k - 1)) / c)
+    ws = 1 / (se ** 2 + tau2)
+    m = (ws * x).sum() / ws.sum()
+    s_ = np.sqrt(1 / ws.sum())
+    return {"k_units": int(k), "pooled_smd": round(float(m), 3),
+            "ci_lo": round(float(m - 1.96 * s_), 3),
+            "ci_hi": round(float(m + 1.96 * s_), 3),
+            "tau": round(float(np.sqrt(tau2)), 3),
+            "I2_pct": round(float(max(0.0, (q - (k - 1)) / q) * 100), 1) if q > 0 else 0.0}
+
+
+def persistence_meta() -> tuple[pd.DataFrame, pd.DataFrame]:
+    t = pd.read_csv(PUB_T / "table14_same_score_theta_smd.csv")
+    rows = []
+    for y, s_ in UNITS:
+        q = f"q_effort_descriptive_{s_.lower()}"
+        sub = t[(t.year == y) & (t.subject == s_) & (t.outcome == q)]
+        if sub.empty:
+            continue
+        k_omit, k_other = archetype_classes(y, s_)
+        cs = pd.read_csv(OUT_RESTRICTED / f"type_lca_class_summary_{y}_{s_}.csv"
+                         ).set_index("class")
+        distinct = bool(cs.loc[k_other, "p_other"] > cs.loc[k_omit, "p_other"])
+        for lab, k in (("omission", k_omit), ("offtax", k_other)):
+            r = sub[sub["class"] == f"Profile {k + 1}"].iloc[0]
+            rows.append({"year": y, "subject": s_, "archetype": lab, "class": k,
+                         "smd": float(r.smd), "ci_lo": float(r.ci_lo),
+                         "ci_hi": float(r.ci_hi),
+                         "se": float((r.ci_hi - r.ci_lo) / 3.92),
+                         "q_bh": float(r.q_bh),
+                         "distinct_offtax_class": distinct})
+    per = pd.DataFrame(rows)
+    pooled = []
+    for lab in ("omission", "offtax"):
+        x = per[per.archetype == lab]
+        rec = dl_pool(x.smd.to_numpy(), x.se.to_numpy())
+        rec.update({"archetype": lab, "subset": "all_units"})
+        pooled.append(rec)
+        if lab == "offtax":
+            xd = x[x.distinct_offtax_class]
+            rec = dl_pool(xd.smd.to_numpy(), xd.se.to_numpy())
+            rec.update({"archetype": lab, "subset": "distinct_offtax_units"})
+            pooled.append(rec)
+    pooled = pd.DataFrame(pooled)[["archetype", "subset", "k_units", "pooled_smd",
+                                   "ci_lo", "ci_hi", "tau", "I2_pct"]]
+    # forest figure
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4.4))
+    for ax, lab, col, title in zip(axes, ("omission", "offtax"),
+                                   ("#E8702A", "#4B3FBF"),
+                                   ("Omission-heavy profile", "Off-taxonomy profile")):
+        x = per[per.archetype == lab].reset_index(drop=True)
+        labels = [f"{YEAR[r.year]} {SUBJ[r.subject]}" for r in x.itertuples()]
+        ypos = np.arange(len(x))[::-1] + 1.5
+        ax.errorbar(x.smd, ypos, xerr=[x.smd - x.ci_lo, x.ci_hi - x.smd],
+                    fmt="o", color=col, ecolor=col, capsize=0, lw=2.2, ms=6)
+        p = pooled[(pooled.archetype == lab) & (pooled.subset == "all_units")].iloc[0]
+        ax.fill([p.ci_lo, p.pooled_smd, p.ci_hi, p.pooled_smd],
+                [0.3, 0.55, 0.3, 0.05], color=col, alpha=0.9)
+        ax.text(p.pooled_smd, -0.35,
+                f"pooled {p.pooled_smd:+.2f} [{p.ci_lo:+.2f}, {p.ci_hi:+.2f}]",
+                ha="center", va="top", fontsize=10)
+        ax.set_yticks(list(ypos) + [0.3])
+        ax.set_yticklabels(labels + ["Pooled (random effects)"], fontsize=9)
+        ax.axvline(0, color="black", lw=1.2)
+        ax.set_title(title, color=col, fontsize=12)
+        ax.set_xlabel(r"SMD vs same-score, same-$\theta$-quartile peers", fontsize=10)
+        ax.set_ylim(-0.9, len(x) + 1.2)
+        ax.grid(axis="x", alpha=0.3)
+        for sp in ("top", "right"):
+            ax.spines[sp].set_visible(False)
+    fig.suptitle("Constructed-response persistence self-report by profile, per year $\\times$ subject",
+                 fontsize=12)
+    fig.tight_layout()
+    fig.savefig(PUB_F / "fig_meta_forest_main.png", dpi=200, bbox_inches="tight")
+    plt.close(fig)
+    per.drop(columns=["se"]).to_csv(PUB_T / "table15a_meta_analysis_inputs.csv", index=False)
+    pooled.to_csv(PUB_T / "table15_meta_analysis_persistence.csv", index=False)
+    return per, pooled
+
+
+# --------------------------------------------------------------------------- #
+# E. synthetic teacher-facing report mock (internally consistent numbers)
+# --------------------------------------------------------------------------- #
+def teacher_report_mock() -> dict:
+    """Two synthetic students on a 14-item booklet (6 constructed-response,
+    8 selection items), identical total score, different composition."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    n_items, n_cr = 14, 6
+    A = {"correct": 6, "omitted": 4, "omitted_cr": 4, "interior_omissions": 3,
+         "wrong_attempted": 4, "off_taxonomy": 1, "partial": 1, "distractor": 2}
+    B = {"correct": 6, "omitted": 1, "omitted_cr": 1, "interior_omissions": 1,
+         "wrong_attempted": 7, "off_taxonomy": 5, "partial": 1, "distractor": 1}
+    for st in (A, B):
+        assert st["correct"] + st["omitted"] + st["wrong_attempted"] == n_items
+        st["attempted"] = n_items - st["omitted"]
+        st["acc_attempted"] = st["correct"] / st["attempted"]
+        st["score_pct"] = st["correct"] / n_items
+        st["omit_pct"] = st["omitted"] / n_items
+    assert A["correct"] == B["correct"]
+
+    import textwrap
+
+    def panel(ax, name, st, tag, color, width=62):
+        ax.set_axis_off()
+        ev = (f"Total score: {st['correct']}/{n_items} items correct ({st['score_pct']:.0%}). "
+              f"Omitted: {st['omitted']}/{n_items} ({st['omit_pct']:.0%}), on constructed-response items "
+              f"({st['omitted_cr']}/{n_cr}); {st['interior_omissions']} of {st['omitted']} interior (a later item answered). "
+              f"Attempted but not correct: {st['wrong_attempted']} "
+              f"(out-of-taxonomy {st['off_taxonomy']}, partial credit {st['partial']}, distractor {st['distractor']}). "
+              f"Accuracy on attempted items: {st['correct']}/{st['attempted']} = {st['acc_attempted']:.2f}.")
+        if tag.startswith("omission"):
+            hyp = ("The score is lowered by abandoning written items mid-test, not by low "
+                   "accuracy on what was attempted.")
+            qs = ("Does the student start written answers and stop? Is blank-leaving specific "
+                  "to writing tasks? Does it change with a worked example?")
+            sup = ("Supported attempting (scaffolded partial answers, credit-for-conditions "
+                   "feedback), before re-teaching content.")
+        else:
+            hyp = ("The student persists on every item but produces answers the scoring "
+                   "taxonomy does not recognize.")
+            qs = ("Are written answers off-task, mis-formatted, or answering a different "
+                  "question? Does the student read the task demand?")
+            sup = ("Feedback on aligning responses with task demands (what the scoring "
+                   "conditions ask for), rather than motivation work.")
+        blocks = [("Observed evidence", ev), ("Interpretive hypothesis", hyp),
+                  ("Questions for the teacher", qs), ("Candidate support to test", sup)]
+        ax.text(0.02, 0.97, f"{name}  -  {tag}", fontsize=11.5, fontweight="bold",
+                color=color, va="top", transform=ax.transAxes)
+        y = 0.88
+        for head, body in blocks:
+            ax.text(0.02, y, head, fontsize=9.5, fontweight="bold", va="top",
+                    transform=ax.transAxes, color="#333333")
+            y -= 0.055
+            lines = textwrap.wrap(body, width)
+            ax.text(0.02, y, "\n".join(lines), fontsize=8.8, va="top",
+                    transform=ax.transAxes, linespacing=1.3)
+            y -= 0.043 * len(lines) + 0.04
+        ax.add_patch(plt.Rectangle((0, 0), 1, 1, fill=False, edgecolor=color,
+                                   lw=1.6, transform=ax.transAxes, clip_on=False))
+
+    fig, axes = plt.subplots(1, 2, figsize=(11, 5.4))
+    panel(axes[0], "Student A", A, "omission-heavy profile", "#E8702A")
+    panel(axes[1], "Student B", B, "off-taxonomy profile", "#4B3FBF")
+    fig.suptitle(f"Same total score ({A['correct']}/{n_items}), different response processes: "
+                 "illustrative report for two synthetic students", fontsize=11.5)
+    fig.tight_layout(rect=(0, 0, 1, 0.95), w_pad=2.5)
+    fig.savefig(PUB_F / "fig9_teacher_report_mock.png", dpi=200, bbox_inches="tight")
+    plt.close(fig)
+    return {"A": A, "B": B}
+
+
 def main() -> None:
+    per, pooled = persistence_meta()
+    print(per.to_string()); print(pooled.to_string())
+    print(teacher_report_mock())
     inc = [r for r in (incremental_value(y, s) for y, s in UNITS) if r]
     inc = pd.DataFrame(inc)
     inc.to_csv(OUT_RESTRICTED / "cr_incremental_value.csv", index=False)

@@ -127,6 +127,7 @@ outputs are `outputs/public/tables/table16`–`table21`:
 | `table19_archetype_correspondence.csv` | Whether the omission-heavy / off-taxonomy classes are matched to each other across rounds |
 | `table20_exemplar_classes_R4_MATH.csv` | Class-level response-type probabilities and semantic rates for the 2022 mathematics exemplar |
 | `table21_concentration_check.csv` | Per unit: maximum class-level standardized partial-credit and distractor rates (no class concentrates partial credit) |
+| `table15_meta_analysis_persistence.csv`, `table15a_meta_analysis_inputs.csv` | Persistence meta-analysis recomputed by script 19 with the archetype rule above and a DerSimonian–Laird random-effects estimator (per-unit inputs in 15a); `fig_meta_forest_main.png` is the matching forest plot. `fig9_teacher_report_mock.png` is the synthetic teacher-facing report used in the paper |
 
 Archetype rule used throughout (scripts 14, 16, 19): omission-heavy = class with
 the largest model-implied omission share; off-taxonomy = class with the largest
